@@ -1,0 +1,866 @@
+{
+  "channel": {
+    "handle": "@LevaToysKrd",
+    "url": "https://t.me/LevaToysKrd",
+    "title": "«Лёва» Мягкие игрушки ОПТОМ Краснодар",
+    "description": "Всех приветствую на нашем канале🤗\nСпециально для Вас, наша компания подобрала лучший ассортимент ведущих фабрик России и Китая🇷🇺🇨🇳\nСоотношение «Высокое качество и низкая цена»👍\nОтправка по Всей России любой ТК из города Краснодар 🚚Следите за публикациями🔥",
+    "subscribers": "2.15K",
+    "avatarUrl": "https://cdn4.telesco.pe/file/OQ448TxC3YB7s_QGaLBw0nXRRw7u7THN5e8rzaojuybM9D4YTMV3Bx7ZqYmpdAAO_YAGYjc0AUjJbTXA2ojSq4JQLuEUNTUJ1SnmXKwKoMV6q06jmsYS6ylyEd48LkGaB8NmS52s2YQWRC405bTzSoR9dKO1TjfCbm84_MoM5UNBhBFZiy9j69DhBjW-elSLVYAwFElQii77zyaIoH3T-wbAcfsF_WTlGol-z2eW9F2yDAltg8tWy7YHMlMRWZhWXDG3AraQeZPIyW2FfwQRHT03_pGxWgQFqp0l6cUVJhQJrXIDdrnnyv3COvqHEB7U7NMh1PeF4ZABfFYZwVLHIQ.jpg",
+    "fallbackAvatar": "./src/assets/images/leva_boutique_emblem_1796826298182.jpg",
+    "managerHandle": "@LevaToysOpt193",
+    "city": "Краснодар",
+    "shippingSummary": "Отправка СДЭК, ОЗОН и любой ТК по всей России"
+  },
+  "products": [
+    {
+      "id": "post-2500",
+      "postId": 2500,
+      "postUrl": "https://t.me/LevaToysKrd/2500",
+      "title": "До Нового года осталось всего 23 дня!",
+      "subtitle": "Самое время подготовиться к праздничному сезону и пополнить ассортимент ",
+      "description": "🎄 До Нового года осталось всего 23 дня!\n\nСамое время подготовиться к праздничному сезону и пополнить ассортимент вашего цветочного магазина!\n\nВпереди новогодняя суета, подарки, встречи с близкими и длинные праздничные каникулы. Покупатели будут искать не только красивые букеты, но и небольшие подарки, которые дарят эмоции. ❤️\n\nЧто рекомендуем добавить в ассортимент:\n🐑 Символ 2027 года — очаровательные овечки и козочки.\n🧸 Трендовые мягкие брелоки.\n🎁 Милые игрушки для дополнения к букетам.\n🕯 Ароматические и новогодние свечи.\n✨ Популярные модели для импульсных покупок.\n\nНе забывайте, что продажи продолжаются и после 31 декабря — впереди ещё все новогодние каникулы!\n\nПодготовьте свои витрины заранее, порадуйте покупателей разнообразием ассортимента и используйте возможности праздничного сезона для увеличения среднего чека.\n\n📦 Уже сейчас принимаем заказы и комплектуем наборы для ваших магазинов.\n\nЖелаем каждому из вас больших продаж, довольных покупателей, минимум списаний и максимальной прибыли!\n\nДавайте завершим 2026 год красивыми результатами! 🚀\n\nС заботой о вашем цветочном бизнесе! ❤️",
+      "category": "seasonal",
+      "audiences": [
+        "flower_shop",
+        "checkout_zone",
+        "gifts"
+      ],
+      "photos": [
+        "./src/assets/images/plush_holiday_gift_1796826297684.jpg"
+      ],
+      "fallbackPhoto": "./src/assets/images/plush_holiday_gift_1796826297684.jpg",
+      "basePrice": 350,
+      "retailEstimate": 823,
+      "tiers": [
+        {
+          "id": "pack-12",
+          "label": "12 шт (старт)",
+          "quantity": 12,
+          "price": 4200,
+          "unitPrice": 350
+        },
+        {
+          "id": "pack-36",
+          "label": "36 шт (опт)",
+          "quantity": 36,
+          "price": 11844,
+          "unitPrice": 329
+        },
+        {
+          "id": "pack-72",
+          "label": "72 шт + стойка",
+          "quantity": 72,
+          "price": 22680,
+          "unitPrice": 315,
+          "bonus": "Витринная стойка в подарок"
+        }
+      ],
+      "date": "2026-12-09T06:26:17+00:00",
+      "views": "160",
+      "hasVideo": false,
+      "isLiveFromChannel": true
+    },
+    {
+      "id": "post-2499",
+      "postId": 2499,
+      "postUrl": "https://t.me/LevaToysKrd/2499",
+      "title": "Ассортимент брелоков · Серия #2499",
+      "subtitle": "Мини-формат с карабином · высокая оборачиваемость",
+      "description": "Полный ассортимент брелков уже в ГРУППЕ🌸",
+      "category": "keychains",
+      "audiences": [
+        "checkout_zone"
+      ],
+      "photos": [
+        "https://cdn4.telesco.pe/file/IEugGg_XmHDrBJanGjD8rDtiF2L--uYXkDYw_baUr98kqMf5ZS2xkceUF-4N3-sJxgZSV-GhY3chvptT65tU7Mgkd95IuEZsOLLA5JFkglnSVbeW_nyhCnABeA9wPEeByaEZodRWSHRg6RR6LmkoQYXQLVXmWBLKOqVmIaESH96oZkYFsqqH8NzKnXd8PEoiaASENGbbpxzoq3b73MhlRwzF_8ys9334vOiW4D_tkxoZ18v6sU768smskGTLDH99bNqqCjQHlSZr8Cx8WWJrUnmbydTudDTEZW_lHFwAlmnYj_XswmGIZHetoMNt8LRmU64lqPb-SZgUczPo1SZPaA.jpg"
+      ],
+      "fallbackPhoto": "./src/assets/images/plush_keychains_set_1796826297276.jpg",
+      "basePrice": 250,
+      "retailEstimate": 588,
+      "tiers": [
+        {
+          "id": "pack-12",
+          "label": "12 шт (старт)",
+          "quantity": 12,
+          "price": 3000,
+          "unitPrice": 250
+        },
+        {
+          "id": "pack-36",
+          "label": "36 шт (опт)",
+          "quantity": 36,
+          "price": 8460,
+          "unitPrice": 235
+        },
+        {
+          "id": "pack-72",
+          "label": "72 шт + стойка",
+          "quantity": 72,
+          "price": 16200,
+          "unitPrice": 225,
+          "bonus": "Витринная стойка в подарок"
+        }
+      ],
+      "date": "2026-12-08T13:23:46+00:00",
+      "views": "242",
+      "hasVideo": false,
+      "isLiveFromChannel": true
+    },
+    {
+      "id": "bibble-collection",
+      "postId": 2496,
+      "postUrl": "https://t.me/LevaToysKrd/2496",
+      "title": "Коллекционный плюш «Биббл»",
+      "subtitle": "Вирусный хит продаж · супермягкий ворс и вышивка",
+      "description": "ЛЕГЕНДА БИББЛ 🔥🔥🔥🔥",
+      "category": "plush",
+      "audiences": [
+        "marketplaces"
+      ],
+      "photos": [
+        "https://cdn4.telesco.pe/file/ebgpG2x2Qgy6B1plhKdB0Gz_z7nA7J6CdPYrz3NtnbufLg6kO3gduJYbMaJ3MKK6TYuvD2ys4kJqVJj_tawBwQofd8qjlouicELUWS50ZJJKcky4cCQIix7YFsTR69K4rSZmP0OW0WwD775ZJPSAtAIgSEgXITX71Hw0Yh6BPb_1pzqxfd-PdJ8KOzu_6OvMobbS4ZwkbY5fmtTOuP3qr7MlnWaAeGpxsse64GF-zQ1gnOE4WJOaNowF5WwyPBufKu4GEonZczvNHGojLxdFmFfOWUadhoLs3TlO3W_1PsRScuyK20f5vz9PYd06CwdGafIDgMNtqYG_u0wOauBVdQ.jpg",
+        "https://cdn4.telesco.pe/file/BWQIgNVfcLqW-M1ohw25vOdv5zRKuYAbVxFXPDQdanaGbtNWz7hbgnpEOILpveJDlCSIp6M303-AvxITKCBpjACb7bzj8zxtgvCWcFziwau0g8uB_pZLZoeopWm5ZKMi4CEAjskX_kw4vfckiPipMRJSH2f9KQY_lqzH_wZKef3-p1ucTbVLxQBiSCL893PROluXYpfxv6gTPdHQulJ8hDnJ3SvEawq3RVJnlT9IsuEXo-IOc3oqDWlOP8eU5ou8dgr5OfLaEqQRC0NzC9f9keZGrPmmkWNXaRhvoVz4wgf0qVumakZEAFcdfRrjYqt-3Y2c8hbhEpWyQAvlupLzmA.jpg",
+        "https://cdn4.telesco.pe/file/vGF2dqE8xwnLzrThg4ci--3sgxFOQ1H3mihqzb89E2jdw6GNFG851xaGXOSKve0ExS7hS_592V9E6srn-4EWY8XvWCm7OJ-TQ8qIG1Kq6qQVgO-jyzk0K8Rc1oVqMe1gxY7vVkMBBRkuh4glhPvPY6o3TBNNvpX42tMOvNZWqckbgPrHrJBnTExaIonC3YMkAEn3Bqxij4KIJ5OcrIymMSTj9axphmqv_jQQRx4BdcisvNFFvWsqyaaf47IhJZFrSy3LpCNfzdEYZrCGfEVVLmEaBSuoFwaVPiQxGmEfGhJYZgOrCVqkH5YYqhZxZ-DuqgXQwH7ss0xAzGpd6mox2Q"
+      ],
+      "fallbackPhoto": "./src/assets/images/plush_bibble_hero_1796826296723.jpg",
+      "basePrice": 490,
+      "retailEstimate": 1152,
+      "tiers": [
+        {
+          "id": "pack-12",
+          "label": "12 шт (старт)",
+          "quantity": 12,
+          "price": 5880,
+          "unitPrice": 490
+        },
+        {
+          "id": "pack-36",
+          "label": "36 шт (опт)",
+          "quantity": 36,
+          "price": 16582,
+          "unitPrice": 461
+        },
+        {
+          "id": "pack-72",
+          "label": "72 шт + стойка",
+          "quantity": 72,
+          "price": 31752,
+          "unitPrice": 441,
+          "bonus": "Витринная стойка в подарок"
+        }
+      ],
+      "badge": "Хит продаж",
+      "date": "2026-12-06T10:01:32+00:00",
+      "views": "443",
+      "hasVideo": false,
+      "isLiveFromChannel": true
+    },
+    {
+      "id": "keychain-sets-main",
+      "postId": 2488,
+      "postUrl": "https://t.me/LevaToysKrd/2488",
+      "title": "Готовые наборы плюшевых брелоков",
+      "subtitle": "16–30 трендовых моделей · оптовые боксы с витринной стойкой",
+      "description": "🧸Готовые наборы брелков\n36 шт — 9 000 ₽\n48 шт — 12 000 ₽\n60 шт — 15 000 ₽\n72 шт — 18 000 ₽ + стойка в подарок 🎁\n\nВ наборе 16-18 моделей\nПо 2-4 шт каждый\nВсе брелки по 250₽\n\nОтдельно стойка 1600₽",
+      "category": "keychains",
+      "audiences": [
+        "checkout_zone",
+        "gifts"
+      ],
+      "photos": [
+        "https://cdn4.telesco.pe/file/qmWBXntvctJXqWQBZlMGKzk8hKfeZCFmt0XH3m19av0a4k7d59fZIxT9qwe6Qi--5lFgAiGnLHXptDiqd3N2nxzDugFGc29Rwqm-ndNIJow0SppfZot9aVxJ4Rd0oCSk4Mlc2j3GyvJ-N01h9RLz0l4AAM-xAIkyfs1GZNY7sT7gtPXbr3_1lp6AG4J1c8IIw3i4pv9pPXw_lJh755pgt0u45km-eSB7hCNfYuosukIwzLNsMlzaU8Aoc0B8s-mi5ugR7xa83ldxPQdB_Vug77KlMtkkKQHI__A49HzmcjhgR7R5-LvMRhiYK4rEJ2DCGtRigT86K2fwlPK4HWDX_A.jpg",
+        "https://cdn4.telesco.pe/file/XBFBudBk_qX3iGQyeO1hH4DqQQ_0XRqobVZe6BQRlEvMkVNettf8DRZs25L1AivEJAvxyVCMorq994VhS1Nt23AVohNa2UbQssXXDCGg10gJDYZ-kzwqk6M0f5pQ3sUTmu451EnvgwTD3oICmz1KNPc_XNVb_CRbbl0d9uu5UEpuku2bZ6FkOrHWc4CMqctWfwKQreJeZfO_tIChLIQe9dW0gbizcPJkfi3TnpKn5NwtT8tkeFnuZ9MD6Y7nEoVA8Oe4lrkCgvl2yTQINOYw4AADrPgO8WLMDwth7oJkYPVL6ynV250Fu0-JIOzUyFcaXpEqJdrj2UEPp-UUbiuLKA.jpg",
+        "https://cdn4.telesco.pe/file/GqB4CsavUbS3fM9uPK4cZTuPk_3Y50gG94tPoTkg_ZpJwLKvploI1FjfPwU2emX3qcYF3KodE41WBNlwVTemb0_DjDzZ5rvr7HdhclllYz9wkEwboDgtvh_tJbnByKKINigdmZN2kkI74WEvvtFHBGjZfl91NSYb7ONma0pKXANnCa2bslDrGgv4exOKu2OHKNGZtM7d_V3HHn85O1cJQU1GN2BIFn6JBdas0bA7aspw4LifGRjgqLv0xtD8AL5KffTxjZx7QsIZ2n_k_Y46viGWFv-U-Yyv9QaME6lXoypf1Zvd5l76ivwMBQU4u2ttFtjVsi1kVPzQlmnPhjfhvg.jpg",
+        "https://cdn4.telesco.pe/file/i_5wcEUyVgWKYcRtKTDvEc7gUVs8bq_QZmjSyDWGz9doJST7xDUne_DWK1gzbn5kVAj0g-yddRZE3P2NKStsXOCEb4j0yiF17opBuRR-ejWfORhIMmACg35bnsHpA8mFS3h9IirHETypn-oV6_YQX5TKessIT6UNKqmVQNKKv7V1UppvkXsYlbleL7PECdhif9RelrkwzQQqEKAQtnxTX_Bd3yM_g96yy9OdB61AKetIueXq7Nxyfn3UD8WS6UWS-uzV570r7EmBwF97ftDZXP7TG9xjbiOjjXA8og7oPngS6Oo_KYHJrX9l_ez2sq-eZrHvzrTjPqvFZfRhe3EciQ.jpg",
+        "https://cdn4.telesco.pe/file/HEYOm8fTQ3Skxvtm5XIbQPR_9u8GzXvjE9SErehzBzLUhH8Y0DYeNckpl6KDPVzQmMRpHne_1yNF2E13LfBv1rCClrg9si83twv6ioNL42z-gIuuq8AIbkFzkX14LwOVC5roeDU_xHVq-glA4T01OjQUPaes_f3_IEk57Yi0_pA_zYA98zFxZ8iwUrXqqOOeyYe8iDjFhqEOj7eX9yyZpSvrkF3nuDXwX_q4YZEPzaedmNFDyA9DMoL7WO_hyQ2LfTXQWUhY4WY13N7-DKmRnKPcAma6-nUEGTqMP6u3dzw8cncrtKP9AugVkIx7F_AaRUYWmLsuE1-TcZ65G_5OsQ.jpg",
+        "https://cdn4.telesco.pe/file/RnFEYZRSKjiXnkskEmtfGeBehQ8XlhOOPi_fbG7GgB1Vma139jBeQxGjBgxxBvxcJ8Tvw871fzRuIxI8A1y6MPLgJhxdFYaAHWMlu2SNJcwsZ2WVRrOWy_dJo21mMQcGiIzr9sgNBc3F4IXh82OTwinWLTs8tJe6OAPr0UXdPrnU-tL1tyCkiQ22hyEh_3_6X0CE0PmstweVNWJHhublQfzuwz1utht50iAqXgvCk6GKPAYBPYdnt_0H67uR4q75N3opznIr7y0iKee8Ub9nZSErX-Sm06iZ33xec1U_XyV34kQ3zlz8e6wLpUSqCsfUXqeQAvREp1W4KgsOz13Nyg.jpg",
+        "https://cdn4.telesco.pe/file/BuuZoGbwePxElRvNEKpf-8YizZpsw-LSJcpj_llDCKoclYBJ2syWaKx8_2GK1_qYzrtSFrObDkxxC7LL_btUccw-P1IlmVflC6y_YYdVvlwkR5f3YL0Y4uyT3qpmbmaD7RBgYyJJ60-_MF6OJipyIrzhA0hYBfaaJ1H0D6ysgEA7y85JWP6untwPs4-dx6Y4TfKD3O_93QPMxPFkb26i4_P0F924ERbxTieu4zZDaSMmJikZXgTiLPEsn350yrQzLpv8Ua5wy3_MHbDftU-NwqW90XhUCese0fLm3_JGO7QC-p4aFjTVEhbGkKqySnf3U6w3BVCnF4elKSPXAkLKdw.jpg",
+        "https://cdn4.telesco.pe/file/YeKo7uFlVdyBJPZWal6JmcI8d5Y-TfQsrECAbzSIwz9iJhFAikPCSqJKDZ13rFA1CHeWoCBewbFMIW5g-xUinsNnloRxAfFTqSRzGsF1eQ7POYzjgPf5ZFrqe7rQhK9T3rZOGJzKkryeM85hWUjoanoqlU6UzbE15mH1qn4sDH8wl2cL06ddZm3cJOzpZWBRrEqwgKWsykW7RYLyDHH3sHuqCt0YVdTVBM5xA7kKwl1AS3W18hpeJoZ6KUUMoHWa81tthQkpeq6qP4x6WTjjSVqPmo0jxQL4vPmMm-YCmT3-QoZld_ItOYddJ_hx4ZhSANpZyp7AlIHJjFM5tIdGTg.jpg",
+        "https://cdn4.telesco.pe/file/RYGI-0Qp_EOR19yqQAVvneQJSRuELFQF3YNXABvBPyDwuySbfXVf3xntknPwfLI_ub584HVxjKbwTrK3Py27im8bJwIhFHRYwqXzR_DuR0mpayu_u0_FkGxEDX7w8rewVtIftFgXtAoWw22QMdQv8XeXeygQf18W6M-fOSw-8m9xuOOksN5WAriyHYS6PW3ofmKQRMj9xDWl7-TluvWqWBc97jKKsWbesUdqM9yTgv0nkZa4mDdkvY8tU7P0Xkr2coNL1fdcX_iGxyGAYOf16iGyJRofCDptoYwArrh4K_UrbeH7fhVnYNcGhHwd7PtXKkM-IENC2TYLgJ6xvUwhng.jpg",
+        "https://cdn4.telesco.pe/file/T7Xc2BlpBXpSvFzYJHHj3mxonragWR_WwSzpSqsaZ1nEpBMyVrCXRNvgWj-Yc4DE5kcEzJrr9DzEevi3eYX1GLWpJliBnJm5DUVXMqkF5PTCNMZvwhbIKvxcl1gJOv7GCC8-NS6h47ooT0AccpK5c542o9i3b-zNjaRd9sBRA04pWsfGcFOb0ZhttZvOHzP-oUVd_GgPVxqZzVuhR4PFaRVTpGp1Ok7X1Gy3gSZU8xgFKw8_4yPRxc-ypznQw6Wfs1ceV-SkIViWFn1EJ2yeVFZ01XctfwuPk3GwHmbgivCCksBNAGZyojLTybNZ-WIMopWPry3GKA9VvoiIz_ltsA.jpg",
+        "https://cdn4.telesco.pe/file/oC41SciI5_zOEEillRocMRGEzct-s9k7A9zKzwEmZSWQwiYZHZd2N9Tds57Tw6a93h8Gb2m0LJVGl3zIT-cmEt3q3mMO4aU_TQilRS3Nwn6snx20-MwIpB4yZCzDGRgXlwjrUL1vadg2uRw1sPnHidtiK1sgf6zzMgMvuf2nl3vnIMdHR8qk5s4Aur3OGPBrGJe-_bgQRIHQMrly_RXEWJaFBes2Awo0vP-VmgtPQoE0Jn4t4a1sMB1gDFHUsSCy-gqJfugp3h6ieNgsiVi2haHfj1N-Pi-6NwR_colHmdPD4OCrmyF7O_AeGwzFH1XCwVQRgNU_KQtoraWpaigeMg.jpg",
+        "https://cdn4.telesco.pe/file/GpB3aHXdpMzAUn2YYNgOhWElX-xnhn7Xqedbm2m-pyXJxwKgLJd2jvGkZETRK85qpSJbemZOVki0fN10bTLPNljnMGEHS6EO9ICnIm-wcN7zD1gmYKjeIoBITi3MSH4rcl0kIdtKZ5UmMsH_2msgdo5GktQ2yveTa8MkOd79__-bAnaJ4RQY_IvPjSNT4QKdxZmedDu5XnWoKkydeoPJZRQqkpNhRf6lfLji6B208lJCACN0OKmelVumYnyPv95GjanS7BTm8xrdd38dGX55JRMg9CCVzwoekw3NIB4kPtNjUxIsS-foOC1mx-6_xNjVsHdhH7ygojltswura_ioog.jpg",
+        "https://cdn4.telesco.pe/file/G6b4NSjTDh4T82ZZSwdzmkXoov9PlEFeVKjYqskKxIW7-kuQBSc6kfmpVvCnVsRH-fogtCuUUiViC5yh63C-WqKIRVgB2XtqE8ZkdPVUwUCTzsMQVhV0vbgXOa6FXLtf9oFt7RN0hpjcIqUBBSoB6WDy3p0yVWu4v2ooveOa84Z4p0yGF581hyr7FuBJTwS5uL9Yl7MH817JCpohMLo4bmwCvGy2UjuGsuWPp1hf8cwHcESRcYUxZzz9H5gZZQXkOSLSaWYIAoqQ0rdz7FiHwHkzqVx4PXY2D0qZcGucOp5Uq1kK7MmVxBvfWdkCMnSxiaPjAH_iKVqdGotEa3dQuA.jpg",
+        "https://cdn4.telesco.pe/file/v8zS5HQ3vuEE00KqEXvvY6CbfY9LQkFL1lTvmTZPNt-N3iEoUt86K-ymPyxTnGPNKroFpGjznQ3L1iZ7nYN7_WDAE3moGAMNURHFm8nt1WgGSJkuPCqaLcO2DcCpenK9vDEJVZHN2Gbcc6NdyBnBh3FewA-vAHlwvLphKpzkrkRfPtb7S6gRyxWNRsvhobifDnONRDoEuPQ0Sl7DWw2QoYxIE6amWHgExXBy3Cz6kJCwbwEbtJ6I2HhVoFPNwDEo8ODoR8S6Ren0TT1ehvu8fVwW3JBcPlZxKtXcpY23GYd6G7dcCXfIxb9YBUXG62W1ZoiMdrkoxzRqEGCtYL_P7Q.jpg"
+      ],
+      "fallbackPhoto": "./src/assets/images/plush_keychains_set_1796826297276.jpg",
+      "basePrice": 250,
+      "retailEstimate": 588,
+      "tiers": [
+        {
+          "id": "tier-36",
+          "label": "36 шт",
+          "quantity": 36,
+          "price": 9000,
+          "unitPrice": 250
+        },
+        {
+          "id": "tier-48",
+          "label": "48 шт",
+          "quantity": 48,
+          "price": 12000,
+          "unitPrice": 250
+        },
+        {
+          "id": "tier-60",
+          "label": "60 шт",
+          "quantity": 60,
+          "price": 15000,
+          "unitPrice": 250
+        },
+        {
+          "id": "tier-72",
+          "label": "72 шт + подарок",
+          "quantity": 72,
+          "price": 18000,
+          "unitPrice": 250,
+          "bonus": "стойка в подарок"
+        }
+      ],
+      "badge": "Стойка в подарок",
+      "date": "2026-11-30T18:21:18+00:00",
+      "views": "973",
+      "hasVideo": false,
+      "isLiveFromChannel": true
+    },
+    {
+      "id": "standalone-display-rack",
+      "postId": 2488,
+      "postUrl": "https://t.me/LevaToysKrd/2488",
+      "title": "Напольно-настольная стойка для игрушек",
+      "subtitle": "Отдельная торговая витрина для прикассовой зоны и зала",
+      "description": "Фирменная стойка для компактной и аккуратной выкладки брелоков и мини-игрушек. При заказе набора от 72 шт — бесплатно в подарок.",
+      "category": "racks",
+      "audiences": [
+        "checkout_zone",
+        "flower_shop"
+      ],
+      "photos": [
+        "./src/assets/images/plush_keychains_set_1796826297276.jpg"
+      ],
+      "fallbackPhoto": "./src/assets/images/plush_keychains_set_1796826297276.jpg",
+      "basePrice": 1600,
+      "retailEstimate": null,
+      "tiers": [
+        {
+          "id": "rack-single",
+          "label": "1 шт (отдельно)",
+          "quantity": 1,
+          "price": 1600,
+          "unitPrice": 1600
+        },
+        {
+          "id": "rack-2",
+          "label": "2 шт (дуэт)",
+          "quantity": 2,
+          "price": 3000,
+          "unitPrice": 1500
+        }
+      ],
+      "badge": "Бесплатно от 72 шт",
+      "date": "2026-11-30T18:21:18+00:00",
+      "views": "973",
+      "hasVideo": false,
+      "isLiveFromChannel": true
+    },
+    {
+      "id": "post-2478",
+      "postId": 2478,
+      "postUrl": "https://t.me/LevaToysKrd/2478",
+      "title": "Новое поступление · Выпуск #2478",
+      "subtitle": "Прямая поставка с фабрик России и Китая",
+      "description": "НОВИНКИ 🌸",
+      "category": "novelties",
+      "audiences": [
+        "gifts",
+        "checkout_zone"
+      ],
+      "photos": [
+        "https://cdn4.telesco.pe/file/Hsvor8Ju_a9X_pWu54gJgVkPyV6B2yP9FyRHVcfdzyZxDdsdHqiG_YhGI3Z5ro8cvCxe_ee9KQYiZgxYGxyELTZpfO1bYStj5S65tkb8ZxhJVYPedJM_eRId8zjDnmObIbZS-a3x2DjjdJlto6Q--KmKUBOao3Xo_YeFJv1Mqr9-BRQVwb6OaQeEwpdoCndfz8bLwYg8BCEu9NzR7hPUhpjxD80H1J1aHHDM2j1m1dsQiSR7QAJ4LdWspNGgQ7ouWmFGkqbtcMEVJGUb3FTJDr6Jo2nkXYdoUme8IaoVaZloug-SfO8z0biy0mXzakFFGf_FSCHDebkK0PdZCqBLGw.jpg",
+        "https://cdn4.telesco.pe/file/bMS-KHOiDMiBVIyUwGD5zIuZ44tCdcxIwf-w9JjAtL0-t-rRQWZLlWQntJEx6D92wIIOne-zyzXQ_DQv3f8kbQJPu4fS3sg2S1-VfZzStTiHzMkny0jg6dF0k5FaIwI_XNMxndDTaADuqzYHKCaEvMzgWcxthTvotOzu1AudJK9dYJuNNA-cy1x_0khURW7IUUNY88F_9bzzf2je6n6kb4ofBjte61JkCyKl5Y5Ws3qftF58tCd6WCQZB3Ur1AsEsdGQYDQGZWyMPOjNM_6qZ-hO1oovo2dBmuYfsakIZd5CvORSmLGGLFC4HaQsh8VAKMpLMDVw9hqPXoUF5XF5SQ.jpg",
+        "https://cdn4.telesco.pe/file/sT3GPbZdoOqiOiaDf9P-RIPcU34mwf1d3skZtP_W4Dy5fdDNfOSBEbN0kP8orKTfeo7WMVdwRp2npGyZ-go17N2IE0PbtBOkBx1G_EHcUOoI3cx0IV78VrF0RQXaRkcuCjYfDt_tPrJgp-jM3fXx7Df1O7JqRDdb5DsN-vD9THW5MNRgKxmhST_SlEPjh-fhs_XTgKMTwO0Ixzi7aQcHJVYBZB0f-IK2vuIFUbHJjrD7VwC6N0Dcy7w1TX2h3yRhGUfVndTw08mDTNS5NmZWC_p97Yl08SBPPnBcuMSmXMysInyQAbp6Pp8eZGAgKCHTxpVse4Q5AS2U6LhRnuCa9g.jpg",
+        "https://cdn4.telesco.pe/file/OG9ebC9hvJ-xUeO3unEmQecakQonJ_DO80wmsCHmjmCVs8FSfTYG8yrdmcaDSEtOb84STlYcf4012qhEyZYTgjaqbu4pWYYKmRiE_7cLEpHxAcD3StLw7hkvxDTDOmS39m-hQMxUCisPnUVu560OEhakj7H3otGUH3ag3grXLNbA-YrzC5bw8m1hRd1RBvQaI9iV2xOjurCDwmqjDPZ9ocPS_tx_VMVpym4E5OQBkgT3I-OvqijL0kMM5x1C2lq_kNJcI_jb9asmhW94wgZMmMCYXsQ0cmU4sRX8TGa9UmNoVZe9MNOvOzxMtvo_-Jx3rBbmMPzl99BTdedX-4DXuQ.jpg",
+        "https://cdn4.telesco.pe/file/XAiJM1JIC_Eqryx2xLKwlJ7DPOG9_-_Iw0ufBCcfeacI5nxh59cg9hO2p42Sr8Wo_4s1EfL963GdwEhaygueFPI0EevQnMug0S5ngmadPU5E9v9a03Hfo25AWxNLK8LANh3V6LvRWtFuKQygpOHk5jNdPlqlIhSDl06qKj8x6TiR4iIblzkf6RAJEfhcqsmxef9zM8ZMP19jQRy70orbFLcgBg5Nu8tF7i8pQ_xR7Tm_Lizx4ky_-rakFWj6vAEqAi_zmgtLbNa-j00oQRAu69ALh3lEam9-1WziyACLNWAXEm3FDkfEFMYE_tW59yhKg2Zip6I8JKgJu6zTIE0TZA.jpg",
+        "https://cdn4.telesco.pe/file/hCUqkz9XFI88ZYsXewmPEmk2RZ69kF8sTJe8ahNNNzpKmBJGm1hwMZFfiGIn3JCAhVu4NmamcTDdqrC4cPk7PTkbOg81cxpy9bqnjNKgNyz7OAKvuy4_m7AjV2UTjijPuoNPkJTVsU7C9v105PSqFPpEhcqHzgD-eom9V-OyVj28AZPqs8xW8GJ16U333USSOCf_IQnHMKF_OStcSsHsN-gBPjM8FZvgDq_beC6_lv9wK-hnglGVdpzc6JnYcTEnyQ2vHw6fh1Q33UyInXiET_bOD5kFBOYFR9pr_1-loUgMtZzz38-_-sErdQd36LgV8Hg547Jj0zzU_vaYkxaixg.jpg",
+        "https://cdn4.telesco.pe/file/tt7OwGcA7zpnwwTX0M2Ul-yJ5gzDY_v8aqKG-RN2Nk51i0f2WM-wEPu9kyqGOnMy7w2tjKqqwuARtkDwAqqXBeUABOiLuzIzZkBNSSb9OeoFvwOuh2wcRtG_SM5xkOl83J7lzkJ02zhWFOeQfGeObFSgiYHMh0KpxdGOQU174SPb6YCYuk77Q6eFMoPegGV3oMEaWCSXj3u8EPIGuZNPA2AALC_ONohlzqJjbq-rCHtPFOFPxoedJJqebTva2S3EEDlXahNtolnFAulHEfKJFfR0gx8sIM3YVWgP6UKgWv19HPusn5ZFrVC_K_2hZuYeZJNL2GkhZgj4i5LqI3KB_A.jpg",
+        "https://cdn4.telesco.pe/file/dvagvfpN_CwSLZNDSUmYeopLoTU3Tf40M0Sa6pR9cybsoHilfzY4h7Z-4h3BTSLr1V14n0INZZKNTEfDPkiPmVkBxB6mpH1SjNIzjX8as12W3hCjocBo0K1bFeQjmaVACMQFcn99_sO1gN1Ipb83QW5lDITRSn4KiuKTtUdd57GMeRdpeh5ZidauTlnO6KLQQA7_35YglxxGGcWo2R7YNsLVkAD0nYtlcLggw6NvQCtzbUZ7H0By4xSvmbG8FN9L-StDjERLNc6nzT-y91eVbOE-9v0CSFH246GmFrwct9AYGw-Mmy_UNB_wvuPszR6f09hV7cs-gqJm57ECGVjQcA.jpg",
+        "https://cdn4.telesco.pe/file/XKZnfRWBb7zuJrRAXNZqXzGoLSiGr2krtEW9hB8b6YQ5OOpqT7Ytk-2XMl6hqB9CZvUhC9d-XscQwdjSgAlNxh6jw5ZWaMADcslXWnxDOHSM7qrB1hsUq8QNiOgQB-ZElnVHlIyzrmySQKGzma2_8pauVGNSrZlwIMeKfvexcqwDsd7TbyeU5qiyeUOAl76LtxQPBi5pqWKEhvCjOF8SW8r88qZ7W2HyayIkSDBWcGU04e1gymt0ezl0Fh4js8SSVPneCUVmVsKm3qbs7iFPgmaqvOD5OoZ6_qL9afQFFi9hwhi0z6n-wPf92iGeC1QsGkwHqZKWf9K1ECjvvHmUdw.jpg",
+        "https://cdn4.telesco.pe/file/bjDqDilnA5RAHXWLwtLMxswJptiUupwcUKY3MX_fMxllJhuNxhmc6821tebqk0ynRQzMP5ikUJLoNPA7w5kAyB_GA2ujNEHvv6scCRX51yGhq7vtFB1v0KwPYLf5mNhWuNXM6eSxGY5Rd87IZfTgBHKmin_oZSIH00qqE1k-HqchFHAUgnkZLvjskhjXNlJqjIKERwVXAvb8t5QRP0Z4riZ3nw-T5ustBvaQRuJq_acNMnmbpQ-GEWEDa0wQUzYIzxrADw0BV9bS0TgWoP7c_fj3EZnpeCbtCU8k4Ys8E6qHbVFDFFm0rQDxaGoLxQ68gt66sWNajvapsEfsUK1BJA.jpg"
+      ],
+      "fallbackPhoto": "./src/assets/images/hero_leva_atelier_1796826297158.jpg",
+      "basePrice": 350,
+      "retailEstimate": 823,
+      "tiers": [
+        {
+          "id": "pack-12",
+          "label": "12 шт (старт)",
+          "quantity": 12,
+          "price": 4200,
+          "unitPrice": 350
+        },
+        {
+          "id": "pack-36",
+          "label": "36 шт (опт)",
+          "quantity": 36,
+          "price": 11844,
+          "unitPrice": 329
+        },
+        {
+          "id": "pack-72",
+          "label": "72 шт + стойка",
+          "quantity": 72,
+          "price": 22680,
+          "unitPrice": 315,
+          "bonus": "Витринная стойка в подарок"
+        }
+      ],
+      "badge": "Новое поступление",
+      "date": "2026-11-30T14:17:33+00:00",
+      "views": "682",
+      "hasVideo": false,
+      "isLiveFromChannel": true
+    },
+    {
+      "id": "post-2466",
+      "postId": 2466,
+      "postUrl": "https://t.me/LevaToysKrd/2466",
+      "title": "Подборка мягких игрушек #2466",
+      "subtitle": "Поставка из Краснодара по всей России",
+      "description": "Актуальное наличие и оптовый прайс в канале @LevaToysKrd",
+      "category": "plush",
+      "audiences": [
+        "gifts",
+        "checkout_zone"
+      ],
+      "photos": [
+        "https://cdn4.telesco.pe/file/Yv7VcS9P82q751LUtCLO--23dVDMQYRt28WKtB6QQtc8hRPMov0yUUIVeChdyZ9Cv-FRoyHk8PeFz2Xcjg519V_fd7a3RCgs_ETt5h1BMnZKl0NuDtWdLxJxX-ic0JgwmrnQZ6vdIZneBsyvqq1-XealbSiOPYo2hrF1p2jri1feDNKfQF71snP8OS2E4F7wtkcxmkG1v4Tqj-CJwYiIj0isYHN-PLERUkLlDVh1ZFKYTu3OAsJjOujiULTPex4rW_NMeynnZcI0Kpk97YFxb6gWKKRtl_V_xNvX_l58YZDTR0p8YC3ppswB4adjc2lWKDIbDDCpQWZuIxsCW3g-7A.jpg",
+        "https://cdn4.telesco.pe/file/gCG4aje07R79MB9xW-9ndSG9MgtjZ39RVzBbrO7oS3VMgz6ut4uHaMl5O04B7aR0rjNTXnVjaPOVfruLZKebMN9HCtRAj0RSsUnPvji-nORjfwyRk7fBSaX0JGGNE5rxpzEByBAolqU6PPDuHFZWnwMUfohfM296x3dK5sJbKuINbIbSMEFMVdzOBDzu7qiTGgJaZu6ME9pHQzpsrRBEtxqtvaok8qJQSW3kxnOzMNCoHcem_lidnL52tSx9V96os_mruw-l160_vAhyVUM1BA1kcZz8oPX1pL6k1J8uyZlZwnRPpJUT3LFHjJyb4Dw4u9cfRUb__SgU3BAyWAywhQ.jpg",
+        "https://cdn4.telesco.pe/file/iE2IcrimQGFGWzNbWM-mnPHW42pRWfOSMfV-yJDcsSo94fACzaX-c-OmI8ABlxmVv0rtbOBUm1erB-FDHCwXw71OGJKZK7ojxA_c6l_s-BrJaBuLL1-RuyT3uU9uV-dGUqoWM49Ta70_XUUHlMz_KmCnawnxLomdopOyquJ2QR9KH46D1v0un63yoryyiWruLPQu23vN3oYdvDxj4Qw9fOg7sf693sZILJSDbZ4DqVstOpQrba8iXW4AfSuDQvNyjiDy835ZiLfdUm0R-xK23ebmhgIO7x9ZavA52nNs6e8lzkTrEpzYTeVn-6g5mX1GfpH0waFutnDAWWqfym6BuA.jpg",
+        "https://cdn4.telesco.pe/file/OTRfpJBfTOdVyOt1zogvB1CUBTQj866lJNEAifNliMNkDBB9swl-cujZfGSuuDKlx9ODk1bCYvRK5lHg4-X2iR4Q7GKAkXHsQsEGQ9AwYamghNiKCZn7WoNsWwYgsPAyupgqecUjihyFYwQgBQo38bALI5M1a1PcZMAm9j2wuAUih_WVyHWDgThqEyF4ntdQMiAVW0kUiQ2GYquTNvDku3zveRYNcy_ThP5GYZCY_VxKNwjGQpL1bCHXr7cgv3tyW-TEPw5n3z33MdkVImkAgRPwYb2MgCTvQE1KuXzD9hrJb47r4_JA2R4J-PrsUw5DP7DHL1-jTiqykAOCL5OaZA.jpg"
+      ],
+      "fallbackPhoto": "./src/assets/images/hero_leva_atelier_1796826297158.jpg",
+      "basePrice": 490,
+      "retailEstimate": 1152,
+      "tiers": [
+        {
+          "id": "pack-12",
+          "label": "12 шт (старт)",
+          "quantity": 12,
+          "price": 5880,
+          "unitPrice": 490
+        },
+        {
+          "id": "pack-36",
+          "label": "36 шт (опт)",
+          "quantity": 36,
+          "price": 16582,
+          "unitPrice": 461
+        },
+        {
+          "id": "pack-72",
+          "label": "72 шт + стойка",
+          "quantity": 72,
+          "price": 31752,
+          "unitPrice": 441,
+          "bonus": "Витринная стойка в подарок"
+        }
+      ],
+      "date": "2026-11-20T15:44:09+00:00",
+      "views": "840",
+      "hasVideo": false,
+      "isLiveFromChannel": true
+    },
+    {
+      "id": "post-2429",
+      "postId": 2429,
+      "postUrl": "https://t.me/LevaToysKrd/2429",
+      "title": "Новое поступление · Выпуск #2429",
+      "subtitle": "Прямая поставка с фабрик России и Китая",
+      "description": "НОВИНКИ ❤️",
+      "category": "novelties",
+      "audiences": [
+        "gifts",
+        "checkout_zone"
+      ],
+      "photos": [
+        "https://cdn4.telesco.pe/file/cDU2I-Avfn4QtjOy0dKk3ON1vFIwy5VzY6EPhA00dgyTD-2POnJO_k4QSj6Nf8QmvMm7jKjkxsIjcdqOlSVqk8beUepqEP1JnAL9y8TXKrCxM8sB8Ff8ORKjP-FHK5grPdPKnUYZ1zQ48wC6P1RIhU3buCB39i5ek1TY90wM1GtvPR2Vcqbxys24qBd-7baNAQF9TJ8MvHRZOw-4slcSraLwt_hn4X6aee4-QFX9ZP5ibA9QzBH_iie2rKqq7TJWegS5Q-9b_1x7b0TKB_oyhC2pZbs34SXqtpN5r0_Pg4xrSxIWXPgWo1ITee3Gvxz6fBrP_M3l6ZyRh4F7UUDwHQ.jpg",
+        "https://cdn4.telesco.pe/file/mkJ27ECcPJhchxGDuwu95v-YRQli1eS_MkSfb7Oh7OFq_kC8xNU1U2B7ihQCd1_HQvkwjbPvivqF_WWo3-8TOe3F4ZcS-05dyEVi6mJRdnYzElELbo0qDrxGosNrzTVRYRVem9iWj2O8wggTuL8_YTenJ0l8iQfoLUiDxAYe4U63XaE8lUbU8mfa8DrD3I2pHNzGXdfYdlamIAUI-bavBwZmxkvYiQaLBjgwqGuC0TEIeXsPD8EtLaTcXTX0X55kf2iPluGsE1wnBUlh2Cj-nm8N2Nk-lkf3mwN2rSMYmRHH_L2XB1BsqiDwXTnRL5otT4RHK7L_Q8X2w3Hpnp1ByA.jpg",
+        "https://cdn4.telesco.pe/file/Yw9L2HXO7xylEwuVWsdtljXSH2g2ZaOCrxYMqszFane1ArUFfTTCT2RaOPOtulzUvFEmRu2lTD8OiCybqaufmm9deGOjmGJaXPy9FQRkuk_9iXmepA0necMawgxXMN6lHDGWw5R2hM0jnoUnUu1FM1WWVT2bKGwOnbC6CPkoZzQiM1UnSRdcr1E63DRs3BVDDtzRxbjsOb6RZD0tVAVsCFGjzL_Mw1BePiYDh7hEiUPXxnAZg9kJLsqxImhgSZwgjZHsYUXywqesjzh9EA2YnAYMJT8801ub_iFW1dabaER2E0avD4E9DmTqDuz0FZELBDoKmTswMaas17TbBuCAHg.jpg",
+        "https://cdn4.telesco.pe/file/JJSBs2bUwy5-6s12H-QEh6-nLeT66sIaR9Q_N18Ar1IrctKkFPQfAmG0AOsBIFz_4cendWbh_0ULczGPTs4BvRDphXgL6zIp_yvw5MujMWp_uqYgBBXX4sJRO1agkY9zPtUl4kXlfCB4yrKSF22ofkBdUXdlFTCZUorPX8IalFqH01emkp5Rci6-f7XYKXCuJp5MA5VfrLG1TZ66DB6oR-G7h6FkiW5TqRE86knpaySvuEFlmLjmwX2rs3eNAZ9XHGUMWg5lHPLNLsPHrBALRhEjaoJ-JVv3tiojthxRbmwyndzSQgKpQ1uBAGxH1e5tv7WZmmg8y9Huf_4eRXXLRg.jpg",
+        "https://cdn4.telesco.pe/file/Wz8FcONRlK6hhew99Yjw6YgkCLefjPspQJ1XwMOM2CG4Hrw0sE0Z2pmF8MG6l0MI7tHvXmfaXvkLogPDtHdqbOh4CQD1LuFO9eDV0USh2QVBjx7VshnxKNlV--PygjUc_kw5fEkjhlSoKK9_OvuUa0khYWdFTBz88PyQLdUARZ0iH2wSn_r73sIyZQhnll8wyEA2JZ4NDPOkyuDmMwYm5aGRRSR7v9KGe8R2D313sC3t4odak5qb3bRZJCUKx2jV1TUgkIusz_pYyRGM7nKs72tAlYmIN2pqZ6hYvAIyBlHPgv7Da0I-4prNeg87Ff1sKk-vsC_hKlFh-xnW2kx9rQ.jpg",
+        "https://cdn4.telesco.pe/file/M3wjjWXuE_WTWPWihpFn9wdw-J0oTiuULcp2wJpVg5pfefpBYO0h-W-7UZg6Us4_bS5t67kILuVsFVd7zd8TN_aG5vc6YEsrIflwLvzm2gC_I2CqaIgio815FvvONxdbatgguq94HwE-e40PcfjXOMcp-j140aYaSZuL5XhIIvdV6FIfzI9MouxwK-hAbzHBiytU9FRG2RvfFvOK8FvcG38xnay9yCikuxhxRXbp7DWsHvgiTbI0uSipn6HC_0zMdShHJIELWSLCUIYqKYMSwqZh1OEqXvzCBrneecDH2fF91cnNYLyzZoBwt7-QZUmVtqc3D2udhKlSWKD-TXLYPw.jpg",
+        "https://cdn4.telesco.pe/file/Dz9dDG0W6tOVyaT3J9-To7NDclvbMuCDerA8kUtGka7I8qTsa4gQiFqfdKroc99A0iCxYCJStLHOTfP2Pw8zGrVrf0F_EYFrSkRIZXxazEaQWw8aGePkwtZnwDMvuveLgXNQJ8d7xVEDYInX2Dyp85NWAKpMvTOuShvKnCEfWl8nYvu7xpNlqUbP2XqfyOZL895qjmEyOJcdcYS9L_dBDkYciELE7qoJwDy07v_D_c8BUpADGnYQY6-zm_QhEQsGN0hTd_B8oqitzI_M0Z1-ZjLNWTX9kEnd1NHPZa0Nw9V4qMoVlTtKjqhEJw3nAj4kcd1ROnMBt1hkrfSyw_7qmA.jpg",
+        "https://cdn4.telesco.pe/file/QXEFc5gHCaUYapFN6y7lQUxUiydgK0ufr638IJBRhBZLW267IC3tkWN0RM7Zwz3H2ikSrmbVO4FYmTZZP-Fs9m8j9UgVVvCBi_fcL1T1g6EAhim7iwvzzN8WvAa5RYrx0WhSGclce4qhjFkPMsAbrZazV_ct7raxD-j-CS7o6aCVSonP2C9JIHb9qD-IHGRiII56Unfvms1GHBFMYfw0D3nZQMPXpraD5fwYCpy2800lNuzmwHXdGs8zr1oofDQ8DWqjmMFMPxMf9iupa9LykRvsvHfWEogbOYafs7vljAuzRTnzwDuEE1DGbGkPLPlJyCvPiZgZjpOd3NeIVs29Mw.jpg",
+        "https://cdn4.telesco.pe/file/jEau_wqgtwkW9V-j9bfXOOYG6_PdC34VA8dniL-cGoIXYnzqHRYRM5IgBOdrk3uD0j0ibefVYfo6bVGDUhLTPl3I0VO8fPvCaH2NhFcXBrnVoeLlcBzLTzbaJgYy3-dm2f5FgXWEYkgjaNVEG_a3BKDQ0Bc8EHZDr4sNL3U5klTUdc7ukY2UCHUDHpRuD_PkoY9bkDqEQD4ckFnECCwkRJhinxta4esURhpT3508P66HpVT2POg4Km17ANxMF1RNnWpxwRxWwITEdjDXBxe0EZIrQJbw5zh6GrfPR7ZOcSEBADyaI2ZJjrE0KsClDOl8sjQjweO0w5tk5w-fnJjcDg.jpg"
+      ],
+      "fallbackPhoto": "./src/assets/images/hero_leva_atelier_1796826297158.jpg",
+      "basePrice": 350,
+      "retailEstimate": 823,
+      "tiers": [
+        {
+          "id": "pack-12",
+          "label": "12 шт (старт)",
+          "quantity": 12,
+          "price": 4200,
+          "unitPrice": 350
+        },
+        {
+          "id": "pack-36",
+          "label": "36 шт (опт)",
+          "quantity": 36,
+          "price": 11844,
+          "unitPrice": 329
+        },
+        {
+          "id": "pack-72",
+          "label": "72 шт + стойка",
+          "quantity": 72,
+          "price": 22680,
+          "unitPrice": 315,
+          "bonus": "Витринная стойка в подарок"
+        }
+      ],
+      "badge": "Новое поступление",
+      "date": "2026-11-03T19:06:00+00:00",
+      "views": "1.32K",
+      "hasVideo": false,
+      "isLiveFromChannel": true
+    },
+    {
+      "id": "post-2427",
+      "postId": 2427,
+      "postUrl": "https://t.me/LevaToysKrd/2427",
+      "title": "Ассортимент брелоков · Серия #2427",
+      "subtitle": "Мини-формат с карабином · высокая оборачиваемость",
+      "description": "Полный ассортимент брелков уже в ГРУППЕ",
+      "category": "keychains",
+      "audiences": [
+        "checkout_zone"
+      ],
+      "photos": [
+        "https://cdn4.telesco.pe/file/C8tDy0LO8c6k0YRdb1-am8dfTr1c9t04gDEwYzLBbgsTyPITFJ7BKxJXZvj6dGSy9EuBFyQL0rrcWucifl5gs43M_FsbNOLACE9ydCkBz1ArQW2yQ0EvzmMPUgYeDEwlQU-ckCTtbeXqulycfdcu-3NS3hcHaflqLxAh6umPFftgwvMGbx3-pCkqsokNuF2qjVU0eHQWCVregQUsd0ox5hkKmVBzcCpCMcqXqWOLzreey6mk3hCXEYThJO_Y68C011WoMUR0vfyUmSYvwHyg-1p9EnuIXplX4X2bfHRFls61ZkAM_gn7ROysPD7PbAgpqC6aPxiWVwG7qWuyhlh81g.jpg"
+      ],
+      "fallbackPhoto": "./src/assets/images/plush_keychains_set_1796826297276.jpg",
+      "basePrice": 250,
+      "retailEstimate": 588,
+      "tiers": [
+        {
+          "id": "pack-12",
+          "label": "12 шт (старт)",
+          "quantity": 12,
+          "price": 3000,
+          "unitPrice": 250
+        },
+        {
+          "id": "pack-36",
+          "label": "36 шт (опт)",
+          "quantity": 36,
+          "price": 8460,
+          "unitPrice": 235
+        },
+        {
+          "id": "pack-72",
+          "label": "72 шт + стойка",
+          "quantity": 72,
+          "price": 16200,
+          "unitPrice": 225,
+          "bonus": "Витринная стойка в подарок"
+        }
+      ],
+      "date": "2026-10-27T16:59:41+00:00",
+      "views": "1.75K",
+      "hasVideo": false,
+      "isLiveFromChannel": true
+    }
+  ],
+  "stories": [
+    {
+      "id": "story-novelties",
+      "title": "Новинки",
+      "categoryLabel": "Свежая поставка",
+      "coverPhoto": "https://cdn4.telesco.pe/file/Hsvor8Ju_a9X_pWu54gJgVkPyV6B2yP9FyRHVcfdzyZxDdsdHqiG_YhGI3Z5ro8cvCxe_ee9KQYiZgxYGxyELTZpfO1bYStj5S65tkb8ZxhJVYPedJM_eRId8zjDnmObIbZS-a3x2DjjdJlto6Q--KmKUBOao3Xo_YeFJv1Mqr9-BRQVwb6OaQeEwpdoCndfz8bLwYg8BCEu9NzR7hPUhpjxD80H1J1aHHDM2j1m1dsQiSR7QAJ4LdWspNGgQ7ouWmFGkqbtcMEVJGUb3FTJDr6Jo2nkXYdoUme8IaoVaZloug-SfO8z0biy0mXzakFFGf_FSCHDebkK0PdZCqBLGw.jpg",
+      "fallbackPhoto": "./src/assets/images/hero_leva_atelier_1796826297158.jpg",
+      "postId": 2478,
+      "postUrl": "https://t.me/LevaToysKrd/2478",
+      "date": "2026-11-30T14:17:33+00:00",
+      "caption": "НОВИНКИ 🌸",
+      "photos": [
+        "https://cdn4.telesco.pe/file/Hsvor8Ju_a9X_pWu54gJgVkPyV6B2yP9FyRHVcfdzyZxDdsdHqiG_YhGI3Z5ro8cvCxe_ee9KQYiZgxYGxyELTZpfO1bYStj5S65tkb8ZxhJVYPedJM_eRId8zjDnmObIbZS-a3x2DjjdJlto6Q--KmKUBOao3Xo_YeFJv1Mqr9-BRQVwb6OaQeEwpdoCndfz8bLwYg8BCEu9NzR7hPUhpjxD80H1J1aHHDM2j1m1dsQiSR7QAJ4LdWspNGgQ7ouWmFGkqbtcMEVJGUb3FTJDr6Jo2nkXYdoUme8IaoVaZloug-SfO8z0biy0mXzakFFGf_FSCHDebkK0PdZCqBLGw.jpg",
+        "https://cdn4.telesco.pe/file/bMS-KHOiDMiBVIyUwGD5zIuZ44tCdcxIwf-w9JjAtL0-t-rRQWZLlWQntJEx6D92wIIOne-zyzXQ_DQv3f8kbQJPu4fS3sg2S1-VfZzStTiHzMkny0jg6dF0k5FaIwI_XNMxndDTaADuqzYHKCaEvMzgWcxthTvotOzu1AudJK9dYJuNNA-cy1x_0khURW7IUUNY88F_9bzzf2je6n6kb4ofBjte61JkCyKl5Y5Ws3qftF58tCd6WCQZB3Ur1AsEsdGQYDQGZWyMPOjNM_6qZ-hO1oovo2dBmuYfsakIZd5CvORSmLGGLFC4HaQsh8VAKMpLMDVw9hqPXoUF5XF5SQ.jpg",
+        "https://cdn4.telesco.pe/file/sT3GPbZdoOqiOiaDf9P-RIPcU34mwf1d3skZtP_W4Dy5fdDNfOSBEbN0kP8orKTfeo7WMVdwRp2npGyZ-go17N2IE0PbtBOkBx1G_EHcUOoI3cx0IV78VrF0RQXaRkcuCjYfDt_tPrJgp-jM3fXx7Df1O7JqRDdb5DsN-vD9THW5MNRgKxmhST_SlEPjh-fhs_XTgKMTwO0Ixzi7aQcHJVYBZB0f-IK2vuIFUbHJjrD7VwC6N0Dcy7w1TX2h3yRhGUfVndTw08mDTNS5NmZWC_p97Yl08SBPPnBcuMSmXMysInyQAbp6Pp8eZGAgKCHTxpVse4Q5AS2U6LhRnuCa9g.jpg",
+        "https://cdn4.telesco.pe/file/OG9ebC9hvJ-xUeO3unEmQecakQonJ_DO80wmsCHmjmCVs8FSfTYG8yrdmcaDSEtOb84STlYcf4012qhEyZYTgjaqbu4pWYYKmRiE_7cLEpHxAcD3StLw7hkvxDTDOmS39m-hQMxUCisPnUVu560OEhakj7H3otGUH3ag3grXLNbA-YrzC5bw8m1hRd1RBvQaI9iV2xOjurCDwmqjDPZ9ocPS_tx_VMVpym4E5OQBkgT3I-OvqijL0kMM5x1C2lq_kNJcI_jb9asmhW94wgZMmMCYXsQ0cmU4sRX8TGa9UmNoVZe9MNOvOzxMtvo_-Jx3rBbmMPzl99BTdedX-4DXuQ.jpg",
+        "https://cdn4.telesco.pe/file/XAiJM1JIC_Eqryx2xLKwlJ7DPOG9_-_Iw0ufBCcfeacI5nxh59cg9hO2p42Sr8Wo_4s1EfL963GdwEhaygueFPI0EevQnMug0S5ngmadPU5E9v9a03Hfo25AWxNLK8LANh3V6LvRWtFuKQygpOHk5jNdPlqlIhSDl06qKj8x6TiR4iIblzkf6RAJEfhcqsmxef9zM8ZMP19jQRy70orbFLcgBg5Nu8tF7i8pQ_xR7Tm_Lizx4ky_-rakFWj6vAEqAi_zmgtLbNa-j00oQRAu69ALh3lEam9-1WziyACLNWAXEm3FDkfEFMYE_tW59yhKg2Zip6I8JKgJu6zTIE0TZA.jpg",
+        "https://cdn4.telesco.pe/file/hCUqkz9XFI88ZYsXewmPEmk2RZ69kF8sTJe8ahNNNzpKmBJGm1hwMZFfiGIn3JCAhVu4NmamcTDdqrC4cPk7PTkbOg81cxpy9bqnjNKgNyz7OAKvuy4_m7AjV2UTjijPuoNPkJTVsU7C9v105PSqFPpEhcqHzgD-eom9V-OyVj28AZPqs8xW8GJ16U333USSOCf_IQnHMKF_OStcSsHsN-gBPjM8FZvgDq_beC6_lv9wK-hnglGVdpzc6JnYcTEnyQ2vHw6fh1Q33UyInXiET_bOD5kFBOYFR9pr_1-loUgMtZzz38-_-sErdQd36LgV8Hg547Jj0zzU_vaYkxaixg.jpg",
+        "https://cdn4.telesco.pe/file/tt7OwGcA7zpnwwTX0M2Ul-yJ5gzDY_v8aqKG-RN2Nk51i0f2WM-wEPu9kyqGOnMy7w2tjKqqwuARtkDwAqqXBeUABOiLuzIzZkBNSSb9OeoFvwOuh2wcRtG_SM5xkOl83J7lzkJ02zhWFOeQfGeObFSgiYHMh0KpxdGOQU174SPb6YCYuk77Q6eFMoPegGV3oMEaWCSXj3u8EPIGuZNPA2AALC_ONohlzqJjbq-rCHtPFOFPxoedJJqebTva2S3EEDlXahNtolnFAulHEfKJFfR0gx8sIM3YVWgP6UKgWv19HPusn5ZFrVC_K_2hZuYeZJNL2GkhZgj4i5LqI3KB_A.jpg",
+        "https://cdn4.telesco.pe/file/dvagvfpN_CwSLZNDSUmYeopLoTU3Tf40M0Sa6pR9cybsoHilfzY4h7Z-4h3BTSLr1V14n0INZZKNTEfDPkiPmVkBxB6mpH1SjNIzjX8as12W3hCjocBo0K1bFeQjmaVACMQFcn99_sO1gN1Ipb83QW5lDITRSn4KiuKTtUdd57GMeRdpeh5ZidauTlnO6KLQQA7_35YglxxGGcWo2R7YNsLVkAD0nYtlcLggw6NvQCtzbUZ7H0By4xSvmbG8FN9L-StDjERLNc6nzT-y91eVbOE-9v0CSFH246GmFrwct9AYGw-Mmy_UNB_wvuPszR6f09hV7cs-gqJm57ECGVjQcA.jpg",
+        "https://cdn4.telesco.pe/file/XKZnfRWBb7zuJrRAXNZqXzGoLSiGr2krtEW9hB8b6YQ5OOpqT7Ytk-2XMl6hqB9CZvUhC9d-XscQwdjSgAlNxh6jw5ZWaMADcslXWnxDOHSM7qrB1hsUq8QNiOgQB-ZElnVHlIyzrmySQKGzma2_8pauVGNSrZlwIMeKfvexcqwDsd7TbyeU5qiyeUOAl76LtxQPBi5pqWKEhvCjOF8SW8r88qZ7W2HyayIkSDBWcGU04e1gymt0ezl0Fh4js8SSVPneCUVmVsKm3qbs7iFPgmaqvOD5OoZ6_qL9afQFFi9hwhi0z6n-wPf92iGeC1QsGkwHqZKWf9K1ECjvvHmUdw.jpg",
+        "https://cdn4.telesco.pe/file/bjDqDilnA5RAHXWLwtLMxswJptiUupwcUKY3MX_fMxllJhuNxhmc6821tebqk0ynRQzMP5ikUJLoNPA7w5kAyB_GA2ujNEHvv6scCRX51yGhq7vtFB1v0KwPYLf5mNhWuNXM6eSxGY5Rd87IZfTgBHKmin_oZSIH00qqE1k-HqchFHAUgnkZLvjskhjXNlJqjIKERwVXAvb8t5QRP0Z4riZ3nw-T5ustBvaQRuJq_acNMnmbpQ-GEWEDa0wQUzYIzxrADw0BV9bS0TgWoP7c_fj3EZnpeCbtCU8k4Ys8E6qHbVFDFFm0rQDxaGoLxQ68gt66sWNajvapsEfsUK1BJA.jpg"
+      ]
+    },
+    {
+      "id": "story-keychains",
+      "title": "Брелоки",
+      "categoryLabel": "Наборы со стойкой",
+      "coverPhoto": "https://cdn4.telesco.pe/file/IEugGg_XmHDrBJanGjD8rDtiF2L--uYXkDYw_baUr98kqMf5ZS2xkceUF-4N3-sJxgZSV-GhY3chvptT65tU7Mgkd95IuEZsOLLA5JFkglnSVbeW_nyhCnABeA9wPEeByaEZodRWSHRg6RR6LmkoQYXQLVXmWBLKOqVmIaESH96oZkYFsqqH8NzKnXd8PEoiaASENGbbpxzoq3b73MhlRwzF_8ys9334vOiW4D_tkxoZ18v6sU768smskGTLDH99bNqqCjQHlSZr8Cx8WWJrUnmbydTudDTEZW_lHFwAlmnYj_XswmGIZHetoMNt8LRmU64lqPb-SZgUczPo1SZPaA.jpg",
+      "fallbackPhoto": "./src/assets/images/plush_keychains_set_1796826297276.jpg",
+      "postId": 2499,
+      "postUrl": "https://t.me/LevaToysKrd/2499",
+      "date": "2026-12-08T13:23:46+00:00",
+      "caption": "Полный ассортимент брелков уже в ГРУППЕ🌸",
+      "photos": [
+        "https://cdn4.telesco.pe/file/IEugGg_XmHDrBJanGjD8rDtiF2L--uYXkDYw_baUr98kqMf5ZS2xkceUF-4N3-sJxgZSV-GhY3chvptT65tU7Mgkd95IuEZsOLLA5JFkglnSVbeW_nyhCnABeA9wPEeByaEZodRWSHRg6RR6LmkoQYXQLVXmWBLKOqVmIaESH96oZkYFsqqH8NzKnXd8PEoiaASENGbbpxzoq3b73MhlRwzF_8ys9334vOiW4D_tkxoZ18v6sU768smskGTLDH99bNqqCjQHlSZr8Cx8WWJrUnmbydTudDTEZW_lHFwAlmnYj_XswmGIZHetoMNt8LRmU64lqPb-SZgUczPo1SZPaA.jpg"
+      ]
+    },
+    {
+      "id": "story-bibble",
+      "title": "Биббл",
+      "categoryLabel": "Хит сезона",
+      "coverPhoto": "https://cdn4.telesco.pe/file/ebgpG2x2Qgy6B1plhKdB0Gz_z7nA7J6CdPYrz3NtnbufLg6kO3gduJYbMaJ3MKK6TYuvD2ys4kJqVJj_tawBwQofd8qjlouicELUWS50ZJJKcky4cCQIix7YFsTR69K4rSZmP0OW0WwD775ZJPSAtAIgSEgXITX71Hw0Yh6BPb_1pzqxfd-PdJ8KOzu_6OvMobbS4ZwkbY5fmtTOuP3qr7MlnWaAeGpxsse64GF-zQ1gnOE4WJOaNowF5WwyPBufKu4GEonZczvNHGojLxdFmFfOWUadhoLs3TlO3W_1PsRScuyK20f5vz9PYd06CwdGafIDgMNtqYG_u0wOauBVdQ.jpg",
+      "fallbackPhoto": "./src/assets/images/plush_bibble_hero_1796826296723.jpg",
+      "postId": 2496,
+      "postUrl": "https://t.me/LevaToysKrd/2496",
+      "date": "2026-12-06T10:01:32+00:00",
+      "caption": "Биббл приехал 🔥",
+      "photos": [
+        "https://cdn4.telesco.pe/file/ebgpG2x2Qgy6B1plhKdB0Gz_z7nA7J6CdPYrz3NtnbufLg6kO3gduJYbMaJ3MKK6TYuvD2ys4kJqVJj_tawBwQofd8qjlouicELUWS50ZJJKcky4cCQIix7YFsTR69K4rSZmP0OW0WwD775ZJPSAtAIgSEgXITX71Hw0Yh6BPb_1pzqxfd-PdJ8KOzu_6OvMobbS4ZwkbY5fmtTOuP3qr7MlnWaAeGpxsse64GF-zQ1gnOE4WJOaNowF5WwyPBufKu4GEonZczvNHGojLxdFmFfOWUadhoLs3TlO3W_1PsRScuyK20f5vz9PYd06CwdGafIDgMNtqYG_u0wOauBVdQ.jpg",
+        "https://cdn4.telesco.pe/file/BWQIgNVfcLqW-M1ohw25vOdv5zRKuYAbVxFXPDQdanaGbtNWz7hbgnpEOILpveJDlCSIp6M303-AvxITKCBpjACb7bzj8zxtgvCWcFziwau0g8uB_pZLZoeopWm5ZKMi4CEAjskX_kw4vfckiPipMRJSH2f9KQY_lqzH_wZKef3-p1ucTbVLxQBiSCL893PROluXYpfxv6gTPdHQulJ8hDnJ3SvEawq3RVJnlT9IsuEXo-IOc3oqDWlOP8eU5ou8dgr5OfLaEqQRC0NzC9f9keZGrPmmkWNXaRhvoVz4wgf0qVumakZEAFcdfRrjYqt-3Y2c8hbhEpWyQAvlupLzmA.jpg"
+      ]
+    },
+    {
+      "id": "story-racks",
+      "title": "Витрины",
+      "categoryLabel": "Отзывы клиентов",
+      "coverPhoto": "https://cdn4.telesco.pe/file/kx0-wr6MMS8TdvhvAtPDe8IiIpwNTo0xPxaP5PHkcCI8bE2hzn1AwmAq_ZiCL1Jrs3D0VEO16u8GT4SuahIFEGcSymFA29xwLH8N5KJA8Sex44WzInvX6YAJ97LySgtyy1WgO9eOFd2of6Ay5HSxHgSiQBXeyCo242GuJ2O525fonYtNje7Nl9EKZ9KQq8cM4fE2g8lLSyMmPey7tfkL5ZG516DgmBKrwIHNfzPbCT4x_7dTblrIqR6rhXIlt_5cen3ekHLkKrsCGKlYupvoLpudq33OlTps8wQfqgKPW20Oo6SW8UpEII4Hfmj7oX0j_I3r1k1H4S7tjx12fEeWoA.jpg",
+      "fallbackPhoto": "./src/assets/images/plush_keychains_set_1796826297276.jpg",
+      "postId": 2495,
+      "postUrl": "https://t.me/LevaToysKrd/2495",
+      "date": "2026-12-01T12:46:58+00:00",
+      "caption": "Ваши стойки 😍😊\nГ.Советск 🌸",
+      "photos": [
+        "https://cdn4.telesco.pe/file/kx0-wr6MMS8TdvhvAtPDe8IiIpwNTo0xPxaP5PHkcCI8bE2hzn1AwmAq_ZiCL1Jrs3D0VEO16u8GT4SuahIFEGcSymFA29xwLH8N5KJA8Sex44WzInvX6YAJ97LySgtyy1WgO9eOFd2of6Ay5HSxHgSiQBXeyCo242GuJ2O525fonYtNje7Nl9EKZ9KQq8cM4fE2g8lLSyMmPey7tfkL5ZG516DgmBKrwIHNfzPbCT4x_7dTblrIqR6rhXIlt_5cen3ekHLkKrsCGKlYupvoLpudq33OlTps8wQfqgKPW20Oo6SW8UpEII4Hfmj7oX0j_I3r1k1H4S7tjx12fEeWoA.jpg"
+      ]
+    },
+    {
+      "id": "story-shipping",
+      "title": "СДЭК",
+      "categoryLabel": "Ежедневные отправки",
+      "coverPhoto": "https://cdn4.telesco.pe/file/uP4yFtfbMLuSGJiMguxTmyY_OzXnrJBgN3XCFGdi4CJPgSor_kTBwG74MELhYuGVkKLUQwsyZj95l2_H66QG4yZsgJweaPjhIIetJLGkIEBEKdydAxsV60K6Qcibe6ZFxsRbI_zvXSYdDAUgXa1d3YKB63BIgzStNrJFgM_Ey_CH35GdWeXCtYWCLh7q-_Lnk-5VxDksDSVXrAsR4jY_tnYK2mSA15ArAcVEntn1oIrXlUEOfmVBeHebwp2EgCEE1yG-c_GR47CM6Ev4wjwbvFVInFC_mUXHhBnJIX3HJTc5BiyDgWdKXJ-eDjEj7XNyj_6QsRTO2INt0bxXxTAgYg",
+      "fallbackPhoto": "./src/assets/images/plush_holiday_gift_1796826297684.jpg",
+      "postId": 2498,
+      "postUrl": "https://t.me/LevaToysKrd/2498",
+      "date": "2026-12-07T06:32:43+00:00",
+      "caption": "Отправки СДЕК 🚀",
+      "photos": [
+        "https://cdn4.telesco.pe/file/uP4yFtfbMLuSGJiMguxTmyY_OzXnrJBgN3XCFGdi4CJPgSor_kTBwG74MELhYuGVkKLUQwsyZj95l2_H66QG4yZsgJweaPjhIIetJLGkIEBEKdydAxsV60K6Qcibe6ZFxsRbI_zvXSYdDAUgXa1d3YKB63BIgzStNrJFgM_Ey_CH35GdWeXCtYWCLh7q-_Lnk-5VxDksDSVXrAsR4jY_tnYK2mSA15ArAcVEntn1oIrXlUEOfmVBeHebwp2EgCEE1yG-c_GR47CM6Ev4wjwbvFVInFC_mUXHhBnJIX3HJTc5BiyDgWdKXJ-eDjEj7XNyj_6QsRTO2INt0bxXxTAgYg"
+      ]
+    },
+    {
+      "id": "story-holiday",
+      "title": "Новый год",
+      "categoryLabel": "Для цветочных",
+      "coverPhoto": "./src/assets/images/plush_holiday_gift_1796826297684.jpg",
+      "fallbackPhoto": "./src/assets/images/plush_holiday_gift_1796826297684.jpg",
+      "postId": 2500,
+      "postUrl": "https://t.me/LevaToysKrd/2500",
+      "date": "2026-12-09T06:26:17+00:00",
+      "caption": "🎄 До Нового года осталось всего 23 дня!\n\nСамое время подготовиться к праздничному сезону и пополнить ассортимент вашего цветочного магазина!\n\nВпереди новогодняя суета, подарки, встречи с близкими и длинные праздничные каникулы. Покупатели будут искать не только красивые букеты, но и небольшие подарки, которые дарят эмоции. ❤️\n\nЧто рекомендуем добавить в ассортимент:\n🐑 Символ 2027 года — очаровательные овечки и козочки.\n🧸 Трендовые мягкие брелоки.\n🎁 Милые игрушки для дополнения к букетам.\n🕯 Ароматические и новогодние свечи.\n✨ Популярные модели для импульсных покупок.\n\nНе забывайте, что продажи продолжаются и после 31 декабря — впереди ещё все новогодние каникулы!\n\nПодготовьте свои витрины заранее, порадуйте покупателей разнообразием ассортимента и используйте возможности праздничного сезона для увеличения среднего чека.\n\n📦 Уже сейчас принимаем заказы и комплектуем наборы для ваших магазинов.\n\nЖелаем каждому из вас больших продаж, довольных покупателей, минимум списаний и максимальной прибыли!\n\nДавайте завершим 2026 год красивыми результатами! 🚀\n\nС заботой о вашем цветочном бизнесе! ❤️",
+      "photos": [
+        "./src/assets/images/plush_holiday_gift_1796826297684.jpg"
+      ]
+    }
+  ],
+  "feed": [
+    {
+      "postId": 2500,
+      "postUrl": "https://t.me/LevaToysKrd/2500",
+      "date": "2026-12-09T06:26:17+00:00",
+      "views": "160",
+      "text": "🎄 До Нового года осталось всего 23 дня!\n\nСамое время подготовиться к праздничному сезону и пополнить ассортимент вашего цветочного магазина!\n\nВпереди новогодняя суета, подарки, встречи с близкими и длинные праздничные каникулы. Покупатели будут искать не только красивые букеты, но и небольшие подарки, которые дарят эмоции. ❤️\n\nЧто рекомендуем добавить в ассортимент:\n🐑 Символ 2027 года — очаровательные овечки и козочки.\n🧸 Трендовые мягкие брелоки.\n🎁 Милые игрушки для дополнения к букетам.\n🕯 Ароматические и новогодние свечи.\n✨ Популярные модели для импульсных покупок.\n\nНе забывайте, что продажи продолжаются и после 31 декабря — впереди ещё все новогодние каникулы!\n\nПодготовьте свои витрины заранее, порадуйте покупателей разнообразием ассортимента и используйте возможности праздничного сезона для увеличения среднего чека.\n\n📦 Уже сейчас принимаем заказы и комплектуем наборы для ваших магазинов.\n\nЖелаем каждому из вас больших продаж, довольных покупателей, минимум списаний и максимальной прибыли!\n\nДавайте завершим 2026 год красивыми результатами! 🚀\n\nС заботой о вашем цветочном бизнесе! ❤️",
+      "photos": [],
+      "hasVideo": false,
+      "tags": []
+    },
+    {
+      "postId": 2499,
+      "postUrl": "https://t.me/LevaToysKrd/2499",
+      "date": "2026-12-08T13:23:46+00:00",
+      "views": "242",
+      "text": "Полный ассортимент брелков уже в ГРУППЕ🌸",
+      "photos": [
+        "https://cdn4.telesco.pe/file/IEugGg_XmHDrBJanGjD8rDtiF2L--uYXkDYw_baUr98kqMf5ZS2xkceUF-4N3-sJxgZSV-GhY3chvptT65tU7Mgkd95IuEZsOLLA5JFkglnSVbeW_nyhCnABeA9wPEeByaEZodRWSHRg6RR6LmkoQYXQLVXmWBLKOqVmIaESH96oZkYFsqqH8NzKnXd8PEoiaASENGbbpxzoq3b73MhlRwzF_8ys9334vOiW4D_tkxoZ18v6sU768smskGTLDH99bNqqCjQHlSZr8Cx8WWJrUnmbydTudDTEZW_lHFwAlmnYj_XswmGIZHetoMNt8LRmU64lqPb-SZgUczPo1SZPaA.jpg"
+      ],
+      "hasVideo": false,
+      "tags": []
+    },
+    {
+      "postId": 2498,
+      "postUrl": "https://t.me/LevaToysKrd/2498",
+      "date": "2026-12-07T06:32:43+00:00",
+      "views": "332",
+      "text": "Отправки СДЕК 🚀",
+      "photos": [
+        "https://cdn4.telesco.pe/file/uP4yFtfbMLuSGJiMguxTmyY_OzXnrJBgN3XCFGdi4CJPgSor_kTBwG74MELhYuGVkKLUQwsyZj95l2_H66QG4yZsgJweaPjhIIetJLGkIEBEKdydAxsV60K6Qcibe6ZFxsRbI_zvXSYdDAUgXa1d3YKB63BIgzStNrJFgM_Ey_CH35GdWeXCtYWCLh7q-_Lnk-5VxDksDSVXrAsR4jY_tnYK2mSA15ArAcVEntn1oIrXlUEOfmVBeHebwp2EgCEE1yG-c_GR47CM6Ev4wjwbvFVInFC_mUXHhBnJIX3HJTc5BiyDgWdKXJ-eDjEj7XNyj_6QsRTO2INt0bxXxTAgYg"
+      ],
+      "hasVideo": true,
+      "tags": []
+    },
+    {
+      "postId": 2496,
+      "postUrl": "https://t.me/LevaToysKrd/2496",
+      "date": "2026-12-06T10:01:32+00:00",
+      "views": "443",
+      "text": "Биббл приехал 🔥",
+      "photos": [
+        "https://cdn4.telesco.pe/file/ebgpG2x2Qgy6B1plhKdB0Gz_z7nA7J6CdPYrz3NtnbufLg6kO3gduJYbMaJ3MKK6TYuvD2ys4kJqVJj_tawBwQofd8qjlouicELUWS50ZJJKcky4cCQIix7YFsTR69K4rSZmP0OW0WwD775ZJPSAtAIgSEgXITX71Hw0Yh6BPb_1pzqxfd-PdJ8KOzu_6OvMobbS4ZwkbY5fmtTOuP3qr7MlnWaAeGpxsse64GF-zQ1gnOE4WJOaNowF5WwyPBufKu4GEonZczvNHGojLxdFmFfOWUadhoLs3TlO3W_1PsRScuyK20f5vz9PYd06CwdGafIDgMNtqYG_u0wOauBVdQ.jpg",
+        "https://cdn4.telesco.pe/file/BWQIgNVfcLqW-M1ohw25vOdv5zRKuYAbVxFXPDQdanaGbtNWz7hbgnpEOILpveJDlCSIp6M303-AvxITKCBpjACb7bzj8zxtgvCWcFziwau0g8uB_pZLZoeopWm5ZKMi4CEAjskX_kw4vfckiPipMRJSH2f9KQY_lqzH_wZKef3-p1ucTbVLxQBiSCL893PROluXYpfxv6gTPdHQulJ8hDnJ3SvEawq3RVJnlT9IsuEXo-IOc3oqDWlOP8eU5ou8dgr5OfLaEqQRC0NzC9f9keZGrPmmkWNXaRhvoVz4wgf0qVumakZEAFcdfRrjYqt-3Y2c8hbhEpWyQAvlupLzmA.jpg"
+      ],
+      "hasVideo": false,
+      "tags": []
+    },
+    {
+      "postId": 2495,
+      "postUrl": "https://t.me/LevaToysKrd/2495",
+      "date": "2026-12-01T12:46:58+00:00",
+      "views": "853",
+      "text": "Ваши стойки 😍😊\nГ.Советск 🌸",
+      "photos": [
+        "https://cdn4.telesco.pe/file/kx0-wr6MMS8TdvhvAtPDe8IiIpwNTo0xPxaP5PHkcCI8bE2hzn1AwmAq_ZiCL1Jrs3D0VEO16u8GT4SuahIFEGcSymFA29xwLH8N5KJA8Sex44WzInvX6YAJ97LySgtyy1WgO9eOFd2of6Ay5HSxHgSiQBXeyCo242GuJ2O525fonYtNje7Nl9EKZ9KQq8cM4fE2g8lLSyMmPey7tfkL5ZG516DgmBKrwIHNfzPbCT4x_7dTblrIqR6rhXIlt_5cen3ekHLkKrsCGKlYupvoLpudq33OlTps8wQfqgKPW20Oo6SW8UpEII4Hfmj7oX0j_I3r1k1H4S7tjx12fEeWoA.jpg"
+      ],
+      "hasVideo": false,
+      "tags": []
+    },
+    {
+      "postId": 2488,
+      "postUrl": "https://t.me/LevaToysKrd/2488",
+      "date": "2026-11-30T18:21:18+00:00",
+      "views": "973",
+      "text": "🧸Готовые наборы брелков\n36 шт — 9 000 ₽\n48 шт — 12 000 ₽\n60 шт — 15 000 ₽\n72 шт — 18 000 ₽ + стойка в подарок 🎁\n\nВ наборе 16-18 моделей\nПо 2-4 шт каждый\nВсе брелки по 250₽\n\nОтдельно стойка 1600₽",
+      "photos": [
+        "https://cdn4.telesco.pe/file/qmWBXntvctJXqWQBZlMGKzk8hKfeZCFmt0XH3m19av0a4k7d59fZIxT9qwe6Qi--5lFgAiGnLHXptDiqd3N2nxzDugFGc29Rwqm-ndNIJow0SppfZot9aVxJ4Rd0oCSk4Mlc2j3GyvJ-N01h9RLz0l4AAM-xAIkyfs1GZNY7sT7gtPXbr3_1lp6AG4J1c8IIw3i4pv9pPXw_lJh755pgt0u45km-eSB7hCNfYuosukIwzLNsMlzaU8Aoc0B8s-mi5ugR7xa83ldxPQdB_Vug77KlMtkkKQHI__A49HzmcjhgR7R5-LvMRhiYK4rEJ2DCGtRigT86K2fwlPK4HWDX_A.jpg",
+        "https://cdn4.telesco.pe/file/XBFBudBk_qX3iGQyeO1hH4DqQQ_0XRqobVZe6BQRlEvMkVNettf8DRZs25L1AivEJAvxyVCMorq994VhS1Nt23AVohNa2UbQssXXDCGg10gJDYZ-kzwqk6M0f5pQ3sUTmu451EnvgwTD3oICmz1KNPc_XNVb_CRbbl0d9uu5UEpuku2bZ6FkOrHWc4CMqctWfwKQreJeZfO_tIChLIQe9dW0gbizcPJkfi3TnpKn5NwtT8tkeFnuZ9MD6Y7nEoVA8Oe4lrkCgvl2yTQINOYw4AADrPgO8WLMDwth7oJkYPVL6ynV250Fu0-JIOzUyFcaXpEqJdrj2UEPp-UUbiuLKA.jpg",
+        "https://cdn4.telesco.pe/file/GqB4CsavUbS3fM9uPK4cZTuPk_3Y50gG94tPoTkg_ZpJwLKvploI1FjfPwU2emX3qcYF3KodE41WBNlwVTemb0_DjDzZ5rvr7HdhclllYz9wkEwboDgtvh_tJbnByKKINigdmZN2kkI74WEvvtFHBGjZfl91NSYb7ONma0pKXANnCa2bslDrGgv4exOKu2OHKNGZtM7d_V3HHn85O1cJQU1GN2BIFn6JBdas0bA7aspw4LifGRjgqLv0xtD8AL5KffTxjZx7QsIZ2n_k_Y46viGWFv-U-Yyv9QaME6lXoypf1Zvd5l76ivwMBQU4u2ttFtjVsi1kVPzQlmnPhjfhvg.jpg",
+        "https://cdn4.telesco.pe/file/i_5wcEUyVgWKYcRtKTDvEc7gUVs8bq_QZmjSyDWGz9doJST7xDUne_DWK1gzbn5kVAj0g-yddRZE3P2NKStsXOCEb4j0yiF17opBuRR-ejWfORhIMmACg35bnsHpA8mFS3h9IirHETypn-oV6_YQX5TKessIT6UNKqmVQNKKv7V1UppvkXsYlbleL7PECdhif9RelrkwzQQqEKAQtnxTX_Bd3yM_g96yy9OdB61AKetIueXq7Nxyfn3UD8WS6UWS-uzV570r7EmBwF97ftDZXP7TG9xjbiOjjXA8og7oPngS6Oo_KYHJrX9l_ez2sq-eZrHvzrTjPqvFZfRhe3EciQ.jpg",
+        "https://cdn4.telesco.pe/file/HEYOm8fTQ3Skxvtm5XIbQPR_9u8GzXvjE9SErehzBzLUhH8Y0DYeNckpl6KDPVzQmMRpHne_1yNF2E13LfBv1rCClrg9si83twv6ioNL42z-gIuuq8AIbkFzkX14LwOVC5roeDU_xHVq-glA4T01OjQUPaes_f3_IEk57Yi0_pA_zYA98zFxZ8iwUrXqqOOeyYe8iDjFhqEOj7eX9yyZpSvrkF3nuDXwX_q4YZEPzaedmNFDyA9DMoL7WO_hyQ2LfTXQWUhY4WY13N7-DKmRnKPcAma6-nUEGTqMP6u3dzw8cncrtKP9AugVkIx7F_AaRUYWmLsuE1-TcZ65G_5OsQ.jpg",
+        "https://cdn4.telesco.pe/file/RnFEYZRSKjiXnkskEmtfGeBehQ8XlhOOPi_fbG7GgB1Vma139jBeQxGjBgxxBvxcJ8Tvw871fzRuIxI8A1y6MPLgJhxdFYaAHWMlu2SNJcwsZ2WVRrOWy_dJo21mMQcGiIzr9sgNBc3F4IXh82OTwinWLTs8tJe6OAPr0UXdPrnU-tL1tyCkiQ22hyEh_3_6X0CE0PmstweVNWJHhublQfzuwz1utht50iAqXgvCk6GKPAYBPYdnt_0H67uR4q75N3opznIr7y0iKee8Ub9nZSErX-Sm06iZ33xec1U_XyV34kQ3zlz8e6wLpUSqCsfUXqeQAvREp1W4KgsOz13Nyg.jpg",
+        "https://cdn4.telesco.pe/file/BuuZoGbwePxElRvNEKpf-8YizZpsw-LSJcpj_llDCKoclYBJ2syWaKx8_2GK1_qYzrtSFrObDkxxC7LL_btUccw-P1IlmVflC6y_YYdVvlwkR5f3YL0Y4uyT3qpmbmaD7RBgYyJJ60-_MF6OJipyIrzhA0hYBfaaJ1H0D6ysgEA7y85JWP6untwPs4-dx6Y4TfKD3O_93QPMxPFkb26i4_P0F924ERbxTieu4zZDaSMmJikZXgTiLPEsn350yrQzLpv8Ua5wy3_MHbDftU-NwqW90XhUCese0fLm3_JGO7QC-p4aFjTVEhbGkKqySnf3U6w3BVCnF4elKSPXAkLKdw.jpg"
+      ],
+      "hasVideo": false,
+      "tags": []
+    },
+    {
+      "postId": 2478,
+      "postUrl": "https://t.me/LevaToysKrd/2478",
+      "date": "2026-11-30T14:17:33+00:00",
+      "views": "682",
+      "text": "НОВИНКИ 🌸",
+      "photos": [
+        "https://cdn4.telesco.pe/file/Hsvor8Ju_a9X_pWu54gJgVkPyV6B2yP9FyRHVcfdzyZxDdsdHqiG_YhGI3Z5ro8cvCxe_ee9KQYiZgxYGxyELTZpfO1bYStj5S65tkb8ZxhJVYPedJM_eRId8zjDnmObIbZS-a3x2DjjdJlto6Q--KmKUBOao3Xo_YeFJv1Mqr9-BRQVwb6OaQeEwpdoCndfz8bLwYg8BCEu9NzR7hPUhpjxD80H1J1aHHDM2j1m1dsQiSR7QAJ4LdWspNGgQ7ouWmFGkqbtcMEVJGUb3FTJDr6Jo2nkXYdoUme8IaoVaZloug-SfO8z0biy0mXzakFFGf_FSCHDebkK0PdZCqBLGw.jpg",
+        "https://cdn4.telesco.pe/file/bMS-KHOiDMiBVIyUwGD5zIuZ44tCdcxIwf-w9JjAtL0-t-rRQWZLlWQntJEx6D92wIIOne-zyzXQ_DQv3f8kbQJPu4fS3sg2S1-VfZzStTiHzMkny0jg6dF0k5FaIwI_XNMxndDTaADuqzYHKCaEvMzgWcxthTvotOzu1AudJK9dYJuNNA-cy1x_0khURW7IUUNY88F_9bzzf2je6n6kb4ofBjte61JkCyKl5Y5Ws3qftF58tCd6WCQZB3Ur1AsEsdGQYDQGZWyMPOjNM_6qZ-hO1oovo2dBmuYfsakIZd5CvORSmLGGLFC4HaQsh8VAKMpLMDVw9hqPXoUF5XF5SQ.jpg",
+        "https://cdn4.telesco.pe/file/sT3GPbZdoOqiOiaDf9P-RIPcU34mwf1d3skZtP_W4Dy5fdDNfOSBEbN0kP8orKTfeo7WMVdwRp2npGyZ-go17N2IE0PbtBOkBx1G_EHcUOoI3cx0IV78VrF0RQXaRkcuCjYfDt_tPrJgp-jM3fXx7Df1O7JqRDdb5DsN-vD9THW5MNRgKxmhST_SlEPjh-fhs_XTgKMTwO0Ixzi7aQcHJVYBZB0f-IK2vuIFUbHJjrD7VwC6N0Dcy7w1TX2h3yRhGUfVndTw08mDTNS5NmZWC_p97Yl08SBPPnBcuMSmXMysInyQAbp6Pp8eZGAgKCHTxpVse4Q5AS2U6LhRnuCa9g.jpg",
+        "https://cdn4.telesco.pe/file/OG9ebC9hvJ-xUeO3unEmQecakQonJ_DO80wmsCHmjmCVs8FSfTYG8yrdmcaDSEtOb84STlYcf4012qhEyZYTgjaqbu4pWYYKmRiE_7cLEpHxAcD3StLw7hkvxDTDOmS39m-hQMxUCisPnUVu560OEhakj7H3otGUH3ag3grXLNbA-YrzC5bw8m1hRd1RBvQaI9iV2xOjurCDwmqjDPZ9ocPS_tx_VMVpym4E5OQBkgT3I-OvqijL0kMM5x1C2lq_kNJcI_jb9asmhW94wgZMmMCYXsQ0cmU4sRX8TGa9UmNoVZe9MNOvOzxMtvo_-Jx3rBbmMPzl99BTdedX-4DXuQ.jpg",
+        "https://cdn4.telesco.pe/file/XAiJM1JIC_Eqryx2xLKwlJ7DPOG9_-_Iw0ufBCcfeacI5nxh59cg9hO2p42Sr8Wo_4s1EfL963GdwEhaygueFPI0EevQnMug0S5ngmadPU5E9v9a03Hfo25AWxNLK8LANh3V6LvRWtFuKQygpOHk5jNdPlqlIhSDl06qKj8x6TiR4iIblzkf6RAJEfhcqsmxef9zM8ZMP19jQRy70orbFLcgBg5Nu8tF7i8pQ_xR7Tm_Lizx4ky_-rakFWj6vAEqAi_zmgtLbNa-j00oQRAu69ALh3lEam9-1WziyACLNWAXEm3FDkfEFMYE_tW59yhKg2Zip6I8JKgJu6zTIE0TZA.jpg",
+        "https://cdn4.telesco.pe/file/hCUqkz9XFI88ZYsXewmPEmk2RZ69kF8sTJe8ahNNNzpKmBJGm1hwMZFfiGIn3JCAhVu4NmamcTDdqrC4cPk7PTkbOg81cxpy9bqnjNKgNyz7OAKvuy4_m7AjV2UTjijPuoNPkJTVsU7C9v105PSqFPpEhcqHzgD-eom9V-OyVj28AZPqs8xW8GJ16U333USSOCf_IQnHMKF_OStcSsHsN-gBPjM8FZvgDq_beC6_lv9wK-hnglGVdpzc6JnYcTEnyQ2vHw6fh1Q33UyInXiET_bOD5kFBOYFR9pr_1-loUgMtZzz38-_-sErdQd36LgV8Hg547Jj0zzU_vaYkxaixg.jpg",
+        "https://cdn4.telesco.pe/file/tt7OwGcA7zpnwwTX0M2Ul-yJ5gzDY_v8aqKG-RN2Nk51i0f2WM-wEPu9kyqGOnMy7w2tjKqqwuARtkDwAqqXBeUABOiLuzIzZkBNSSb9OeoFvwOuh2wcRtG_SM5xkOl83J7lzkJ02zhWFOeQfGeObFSgiYHMh0KpxdGOQU174SPb6YCYuk77Q6eFMoPegGV3oMEaWCSXj3u8EPIGuZNPA2AALC_ONohlzqJjbq-rCHtPFOFPxoedJJqebTva2S3EEDlXahNtolnFAulHEfKJFfR0gx8sIM3YVWgP6UKgWv19HPusn5ZFrVC_K_2hZuYeZJNL2GkhZgj4i5LqI3KB_A.jpg",
+        "https://cdn4.telesco.pe/file/dvagvfpN_CwSLZNDSUmYeopLoTU3Tf40M0Sa6pR9cybsoHilfzY4h7Z-4h3BTSLr1V14n0INZZKNTEfDPkiPmVkBxB6mpH1SjNIzjX8as12W3hCjocBo0K1bFeQjmaVACMQFcn99_sO1gN1Ipb83QW5lDITRSn4KiuKTtUdd57GMeRdpeh5ZidauTlnO6KLQQA7_35YglxxGGcWo2R7YNsLVkAD0nYtlcLggw6NvQCtzbUZ7H0By4xSvmbG8FN9L-StDjERLNc6nzT-y91eVbOE-9v0CSFH246GmFrwct9AYGw-Mmy_UNB_wvuPszR6f09hV7cs-gqJm57ECGVjQcA.jpg",
+        "https://cdn4.telesco.pe/file/XKZnfRWBb7zuJrRAXNZqXzGoLSiGr2krtEW9hB8b6YQ5OOpqT7Ytk-2XMl6hqB9CZvUhC9d-XscQwdjSgAlNxh6jw5ZWaMADcslXWnxDOHSM7qrB1hsUq8QNiOgQB-ZElnVHlIyzrmySQKGzma2_8pauVGNSrZlwIMeKfvexcqwDsd7TbyeU5qiyeUOAl76LtxQPBi5pqWKEhvCjOF8SW8r88qZ7W2HyayIkSDBWcGU04e1gymt0ezl0Fh4js8SSVPneCUVmVsKm3qbs7iFPgmaqvOD5OoZ6_qL9afQFFi9hwhi0z6n-wPf92iGeC1QsGkwHqZKWf9K1ECjvvHmUdw.jpg",
+        "https://cdn4.telesco.pe/file/bjDqDilnA5RAHXWLwtLMxswJptiUupwcUKY3MX_fMxllJhuNxhmc6821tebqk0ynRQzMP5ikUJLoNPA7w5kAyB_GA2ujNEHvv6scCRX51yGhq7vtFB1v0KwPYLf5mNhWuNXM6eSxGY5Rd87IZfTgBHKmin_oZSIH00qqE1k-HqchFHAUgnkZLvjskhjXNlJqjIKERwVXAvb8t5QRP0Z4riZ3nw-T5ustBvaQRuJq_acNMnmbpQ-GEWEDa0wQUzYIzxrADw0BV9bS0TgWoP7c_fj3EZnpeCbtCU8k4Ys8E6qHbVFDFFm0rQDxaGoLxQ68gt66sWNajvapsEfsUK1BJA.jpg"
+      ],
+      "hasVideo": false,
+      "tags": []
+    },
+    {
+      "postId": 2476,
+      "postUrl": "https://t.me/LevaToysKrd/2476",
+      "date": "2026-11-29T14:43:36+00:00",
+      "views": "649",
+      "text": "Отправки ОЗОН и СДЕК 🚀",
+      "photos": [
+        "https://cdn4.telesco.pe/file/UNRLooyCuw967x8MPCofS15ebv3eYqtodvnr5FR1e5cup2EI2TH2QYyGof0XB5e-gOwYgA8cV_C2-HmFSHiMtPv7pIRxh8Hu7muZzd4_2rMmk5DEISng3MLYnlj6l04aI2OBnSTPouSgY5NjJHbPOlOrAcV9DevrMnV4VumMrlhy3CbCBp09sTb1UAYXiKkcPx49aUqGG5gZL-7nA81VLqWTUPRrCu0xYnfwLZwQmIYheomfmzeXBnYueNH4x2zXmKnIRi_QVQeI476-UKFBPboG5EjRgdamPOHs4YhLCIsKz1IxjFfJadBgh6hVyiPjotoKQPHHpiAt2LxQ23ZzEQ.jpg",
+        "https://cdn4.telesco.pe/file/pmMVOMcxTuh5CUzBGZFzp9WDn9EPpNEDzscO56VTtjTNRQk8i0mGjNAFE0lxNSmnuId8KRq5jq7zahef7bBf5q7ql0PUrUj4LB202xTAn-iRJl_Yi7hUz1BenuY3aSZarnIOOZPxFtNsW12QfKnsUiSrolQyXseFXvJT5ULr1YqJHeEJhKubIRVbE2I4Pzm0i9zlf2t1Q4sN2MDwT3q2hhiYTN4yNeDYd7c0DU_LP-Il6ltpfhe8Jj_W_Ur5LEu7_ZAOqRBs4Gmolx0e1xSZup47cU4mGQy3WSqU5s2szajHb9wkbYrfaxZa_3D8EheqOZ36vgfwRtcmHfpXYhlRbw.jpg"
+      ],
+      "hasVideo": false,
+      "tags": []
+    },
+    {
+      "postId": 2471,
+      "postUrl": "https://t.me/LevaToysKrd/2471",
+      "date": "2026-11-25T11:13:18+00:00",
+      "views": "811",
+      "text": "🧸Готовые наборы брелков\n36 шт — 9 000 ₽\n48 шт — 12 000 ₽\n60 шт — 15 000 ₽\n72 шт — 18 000 ₽ + стойка в подарок 🎁\n\nВ наборе 16-18 моделей\nПо 2-4 шт каждый\nВсе брелки по 250₽\n\nОтдельно стойка 1600₽",
+      "photos": [
+        "https://cdn4.telesco.pe/file/YeKo7uFlVdyBJPZWal6JmcI8d5Y-TfQsrECAbzSIwz9iJhFAikPCSqJKDZ13rFA1CHeWoCBewbFMIW5g-xUinsNnloRxAfFTqSRzGsF1eQ7POYzjgPf5ZFrqe7rQhK9T3rZOGJzKkryeM85hWUjoanoqlU6UzbE15mH1qn4sDH8wl2cL06ddZm3cJOzpZWBRrEqwgKWsykW7RYLyDHH3sHuqCt0YVdTVBM5xA7kKwl1AS3W18hpeJoZ6KUUMoHWa81tthQkpeq6qP4x6WTjjSVqPmo0jxQL4vPmMm-YCmT3-QoZld_ItOYddJ_hx4ZhSANpZyp7AlIHJjFM5tIdGTg.jpg",
+        "https://cdn4.telesco.pe/file/RYGI-0Qp_EOR19yqQAVvneQJSRuELFQF3YNXABvBPyDwuySbfXVf3xntknPwfLI_ub584HVxjKbwTrK3Py27im8bJwIhFHRYwqXzR_DuR0mpayu_u0_FkGxEDX7w8rewVtIftFgXtAoWw22QMdQv8XeXeygQf18W6M-fOSw-8m9xuOOksN5WAriyHYS6PW3ofmKQRMj9xDWl7-TluvWqWBc97jKKsWbesUdqM9yTgv0nkZa4mDdkvY8tU7P0Xkr2coNL1fdcX_iGxyGAYOf16iGyJRofCDptoYwArrh4K_UrbeH7fhVnYNcGhHwd7PtXKkM-IENC2TYLgJ6xvUwhng.jpg",
+        "https://cdn4.telesco.pe/file/T7Xc2BlpBXpSvFzYJHHj3mxonragWR_WwSzpSqsaZ1nEpBMyVrCXRNvgWj-Yc4DE5kcEzJrr9DzEevi3eYX1GLWpJliBnJm5DUVXMqkF5PTCNMZvwhbIKvxcl1gJOv7GCC8-NS6h47ooT0AccpK5c542o9i3b-zNjaRd9sBRA04pWsfGcFOb0ZhttZvOHzP-oUVd_GgPVxqZzVuhR4PFaRVTpGp1Ok7X1Gy3gSZU8xgFKw8_4yPRxc-ypznQw6Wfs1ceV-SkIViWFn1EJ2yeVFZ01XctfwuPk3GwHmbgivCCksBNAGZyojLTybNZ-WIMopWPry3GKA9VvoiIz_ltsA.jpg",
+        "https://cdn4.telesco.pe/file/oC41SciI5_zOEEillRocMRGEzct-s9k7A9zKzwEmZSWQwiYZHZd2N9Tds57Tw6a93h8Gb2m0LJVGl3zIT-cmEt3q3mMO4aU_TQilRS3Nwn6snx20-MwIpB4yZCzDGRgXlwjrUL1vadg2uRw1sPnHidtiK1sgf6zzMgMvuf2nl3vnIMdHR8qk5s4Aur3OGPBrGJe-_bgQRIHQMrly_RXEWJaFBes2Awo0vP-VmgtPQoE0Jn4t4a1sMB1gDFHUsSCy-gqJfugp3h6ieNgsiVi2haHfj1N-Pi-6NwR_colHmdPD4OCrmyF7O_AeGwzFH1XCwVQRgNU_KQtoraWpaigeMg.jpg",
+        "https://cdn4.telesco.pe/file/GpB3aHXdpMzAUn2YYNgOhWElX-xnhn7Xqedbm2m-pyXJxwKgLJd2jvGkZETRK85qpSJbemZOVki0fN10bTLPNljnMGEHS6EO9ICnIm-wcN7zD1gmYKjeIoBITi3MSH4rcl0kIdtKZ5UmMsH_2msgdo5GktQ2yveTa8MkOd79__-bAnaJ4RQY_IvPjSNT4QKdxZmedDu5XnWoKkydeoPJZRQqkpNhRf6lfLji6B208lJCACN0OKmelVumYnyPv95GjanS7BTm8xrdd38dGX55JRMg9CCVzwoekw3NIB4kPtNjUxIsS-foOC1mx-6_xNjVsHdhH7ygojltswura_ioog.jpg"
+      ],
+      "hasVideo": false,
+      "tags": []
+    },
+    {
+      "postId": 2470,
+      "postUrl": "https://t.me/LevaToysKrd/2470",
+      "date": "2026-11-21T10:21:09+00:00",
+      "views": "939",
+      "text": "ЛЕГЕНДА БИББЛ 🔥🔥🔥🔥",
+      "photos": [
+        "https://cdn4.telesco.pe/file/vGF2dqE8xwnLzrThg4ci--3sgxFOQ1H3mihqzb89E2jdw6GNFG851xaGXOSKve0ExS7hS_592V9E6srn-4EWY8XvWCm7OJ-TQ8qIG1Kq6qQVgO-jyzk0K8Rc1oVqMe1gxY7vVkMBBRkuh4glhPvPY6o3TBNNvpX42tMOvNZWqckbgPrHrJBnTExaIonC3YMkAEn3Bqxij4KIJ5OcrIymMSTj9axphmqv_jQQRx4BdcisvNFFvWsqyaaf47IhJZFrSy3LpCNfzdEYZrCGfEVVLmEaBSuoFwaVPiQxGmEfGhJYZgOrCVqkH5YYqhZxZ-DuqgXQwH7ss0xAzGpd6mox2Q"
+      ],
+      "hasVideo": true,
+      "tags": []
+    },
+    {
+      "postId": 2466,
+      "postUrl": "https://t.me/LevaToysKrd/2466",
+      "date": "2026-11-20T15:44:09+00:00",
+      "views": "840",
+      "text": "",
+      "photos": [
+        "https://cdn4.telesco.pe/file/Yv7VcS9P82q751LUtCLO--23dVDMQYRt28WKtB6QQtc8hRPMov0yUUIVeChdyZ9Cv-FRoyHk8PeFz2Xcjg519V_fd7a3RCgs_ETt5h1BMnZKl0NuDtWdLxJxX-ic0JgwmrnQZ6vdIZneBsyvqq1-XealbSiOPYo2hrF1p2jri1feDNKfQF71snP8OS2E4F7wtkcxmkG1v4Tqj-CJwYiIj0isYHN-PLERUkLlDVh1ZFKYTu3OAsJjOujiULTPex4rW_NMeynnZcI0Kpk97YFxb6gWKKRtl_V_xNvX_l58YZDTR0p8YC3ppswB4adjc2lWKDIbDDCpQWZuIxsCW3g-7A.jpg",
+        "https://cdn4.telesco.pe/file/gCG4aje07R79MB9xW-9ndSG9MgtjZ39RVzBbrO7oS3VMgz6ut4uHaMl5O04B7aR0rjNTXnVjaPOVfruLZKebMN9HCtRAj0RSsUnPvji-nORjfwyRk7fBSaX0JGGNE5rxpzEByBAolqU6PPDuHFZWnwMUfohfM296x3dK5sJbKuINbIbSMEFMVdzOBDzu7qiTGgJaZu6ME9pHQzpsrRBEtxqtvaok8qJQSW3kxnOzMNCoHcem_lidnL52tSx9V96os_mruw-l160_vAhyVUM1BA1kcZz8oPX1pL6k1J8uyZlZwnRPpJUT3LFHjJyb4Dw4u9cfRUb__SgU3BAyWAywhQ.jpg",
+        "https://cdn4.telesco.pe/file/iE2IcrimQGFGWzNbWM-mnPHW42pRWfOSMfV-yJDcsSo94fACzaX-c-OmI8ABlxmVv0rtbOBUm1erB-FDHCwXw71OGJKZK7ojxA_c6l_s-BrJaBuLL1-RuyT3uU9uV-dGUqoWM49Ta70_XUUHlMz_KmCnawnxLomdopOyquJ2QR9KH46D1v0un63yoryyiWruLPQu23vN3oYdvDxj4Qw9fOg7sf693sZILJSDbZ4DqVstOpQrba8iXW4AfSuDQvNyjiDy835ZiLfdUm0R-xK23ebmhgIO7x9ZavA52nNs6e8lzkTrEpzYTeVn-6g5mX1GfpH0waFutnDAWWqfym6BuA.jpg",
+        "https://cdn4.telesco.pe/file/OTRfpJBfTOdVyOt1zogvB1CUBTQj866lJNEAifNliMNkDBB9swl-cujZfGSuuDKlx9ODk1bCYvRK5lHg4-X2iR4Q7GKAkXHsQsEGQ9AwYamghNiKCZn7WoNsWwYgsPAyupgqecUjihyFYwQgBQo38bALI5M1a1PcZMAm9j2wuAUih_WVyHWDgThqEyF4ntdQMiAVW0kUiQ2GYquTNvDku3zveRYNcy_ThP5GYZCY_VxKNwjGQpL1bCHXr7cgv3tyW-TEPw5n3z33MdkVImkAgRPwYb2MgCTvQE1KuXzD9hrJb47r4_JA2R4J-PrsUw5DP7DHL1-jTiqykAOCL5OaZA.jpg"
+      ],
+      "hasVideo": false,
+      "tags": []
+    },
+    {
+      "postId": 2456,
+      "postUrl": "https://t.me/LevaToysKrd/2456",
+      "date": "2026-11-20T15:44:07+00:00",
+      "views": "818",
+      "text": "🧸Готовые наборы брелков\n36 шт — 9 000 ₽\n48 шт — 12 000 ₽\n60 шт — 15 000 ₽\n72 шт — 18 000 ₽ + стойка в подарок 🎁\n\nВ наборе 16-18 моделей\nПо 2-4 шт каждый\nВсе брелки по 250₽\n\nОтдельно стойка 1600₽",
+      "photos": [
+        "https://cdn4.telesco.pe/file/G6b4NSjTDh4T82ZZSwdzmkXoov9PlEFeVKjYqskKxIW7-kuQBSc6kfmpVvCnVsRH-fogtCuUUiViC5yh63C-WqKIRVgB2XtqE8ZkdPVUwUCTzsMQVhV0vbgXOa6FXLtf9oFt7RN0hpjcIqUBBSoB6WDy3p0yVWu4v2ooveOa84Z4p0yGF581hyr7FuBJTwS5uL9Yl7MH817JCpohMLo4bmwCvGy2UjuGsuWPp1hf8cwHcESRcYUxZzz9H5gZZQXkOSLSaWYIAoqQ0rdz7FiHwHkzqVx4PXY2D0qZcGucOp5Uq1kK7MmVxBvfWdkCMnSxiaPjAH_iKVqdGotEa3dQuA.jpg",
+        "https://cdn4.telesco.pe/file/v8zS5HQ3vuEE00KqEXvvY6CbfY9LQkFL1lTvmTZPNt-N3iEoUt86K-ymPyxTnGPNKroFpGjznQ3L1iZ7nYN7_WDAE3moGAMNURHFm8nt1WgGSJkuPCqaLcO2DcCpenK9vDEJVZHN2Gbcc6NdyBnBh3FewA-vAHlwvLphKpzkrkRfPtb7S6gRyxWNRsvhobifDnONRDoEuPQ0Sl7DWw2QoYxIE6amWHgExXBy3Cz6kJCwbwEbtJ6I2HhVoFPNwDEo8ODoR8S6Ren0TT1ehvu8fVwW3JBcPlZxKtXcpY23GYd6G7dcCXfIxb9YBUXG62W1ZoiMdrkoxzRqEGCtYL_P7Q.jpg",
+        "https://cdn4.telesco.pe/file/KSVHdS5glhA-XBJe-NFqYNKvZUeN5UXlgs1ef02POOaxWxEun6ZNfKRABfYBu57XYXk0IwCFvc6TjbpKB1kljzFNCqu7tH-nXzQRTI_A5Sfd9plG1pqWbmzH8iVw4HEIhp9Od2OZK99hgKMeG8r008CAGCS5C4BiYXqAhq3CRo2RggnSGOVkpFz55RHSPfmR6HtgNtRMQQNBg649sZHVVr-9K3YxPttSsr3z4s2dOTaDu2FGZfCsznbDNnEInmII0n8CgxO93ULP6oSOq7OKmnCazbAAEHYPiMO7d7zkjYHSNywOJCNfnoVZ3z0_FmITiCL9S53aIUeG8e3cgHEJEQ.jpg",
+        "https://cdn4.telesco.pe/file/nknY4h99SQHKUB1r5CxDHAb0Qjtnom2OIIvOprrw9yjCDxJFocoRXmvjzspXsrQ63xuXyWkqVqnAOB5ly7goX8T2oQZ8M1PrEnu5KRuNGKSj2dIJWp1c8EBLSFzw7dHQ3IxamSHOy0ZRO13oOMMuzrNIsRChoiAdWjNSvE4WEvdNIjwjVFFH9i6I3KrhgfkyD-80xYkH3McGW3rFL0ewnSt_7mvUTMYfrjRItCvWZzfbsMNn_JJtqBMMtaGzmCqE0jZpdMRdNS8Pkd4ofP9bPk3SMUvo7NB7olV6uRw3lr9IH4Q5-KZKQU6aQYdpDdMu3npysLfSpWHfp-ryagKJgw.jpg",
+        "https://cdn4.telesco.pe/file/mf4-WzKcwhPZg7LCc7810m85BS9FulZxp-ETGwyhv6XndXUCSUfdh2jJme-sEldv5vxpKhwMggj2yvZeMr0G8IYKvgadWH-jnH_D1BWb6a5qqveCj1IfqzhfN_8-YQ3EqoWDAFmaaHYbrYGQvRkRe1rGsvd-d-8kbt7sQ3lKECdfQToCoYZkQizDL_NV0uUF4M9D7vwQuUdMQx9auqSQHuBx3_2Brm5_wksSXi1HIUsdrVVKecYF_oxRW7kJilG2VDcZT0OjDLdH2bMejweC7F-6NvY1Ma69oKv3mwOudDu-dzd9YjNSQDCE7jZaVVN53i_MCQVPYJcYK0sddht5YQ.jpg",
+        "https://cdn4.telesco.pe/file/oMLy7T71MSgumRhUu1RVrkoRldezQVNjRbnHyV-OmHH9veWEkdTvDTsvKyPyQBE_fXtmm92zR2NGHklaBnaYE4py3ngWc37GOYM_apfGP7AJDCp3cdm-0yIAEPaC7gSz0sU3Zt6-1TYJF3HGN7FPXb6VyzaC8q0BQkgMiU6WGbD6TifUm0fxIV9NobLqVFdzoi7J3TkY52fxMWNmha9nC6ggCDp9DHvD8no6guYtd8sksUPUpmvQxJq04lgia3VzL6N9gInmt50CXBqSj5NvMxXa-enT262LDx_18aUN-GIxOi07GymWriQjNrkVWbb9cs1b65B6E0go51c17iHsxw.jpg",
+        "https://cdn4.telesco.pe/file/sq1zqOSdkIO-xb2B5ehp-bULCbtpQGedt9Zc4c37Bht3nyBoLyJBD09Z2iGa72ogyOyd6-_JIUAC8Qr7tNkUKSVLcb0EtsHlZCZq1mmxCqwb5CvFwRVDcJvyrOP-GgCKHrVniXVN7fNcZmQma-I71dKKKv490bNhW9PPFn-f8J-ch-FMW8V8mFZRQbse3dJef3b4yYvpF_91Bp7Ceh9NPnc2NJ5A_mmYqjrh4YMerUG_j2Lq2pLmSc5pBC_hPDnfPLeBiEYXtj_86Zu64rBq-UxzK9vSxK5wxP1J25xlm1uxN1H7mKJovTQzK_p6tfyBXw7aJjaPiV4wDkhzoq9raw.jpg",
+        "https://cdn4.telesco.pe/file/c4PbWkdP2mXHQhxbQQYvqdCL2LJIphoofQdbohkNS3y7T4ZR9l1qTWKxAvMck2-Qjy32IyIfcBuD61DAYJGTs8DogW2f0AhyDYGK5KOrslkmqjiPHTc5kMHZV9NaYWJZHm5A7ZDagEV2qKLo1DM9jTSRDX7Cd18aQTAl2mVF9b8Iia_QWr8Qap0MDNfi69_8RuRY8JZDOg5NzYS6M-LXMLgcHfnsGoZl_6jtOYWlGeBxY4J0nwr_-iw3kD9-RP7gDWVdJtZBf7up9N45ZXXrHoRvzvWznreHBjNIumZwXbIS_yEz3MNHPtTRwK14h-Mbubq74K06l7ucq5j9GkoSjw.jpg",
+        "https://cdn4.telesco.pe/file/PDYeLtBgu9dKhKUPcoJyTpcL-rWHQndE9A9J7RSaszLUt4lI6Sy1hWduLUz4ZKNBvTVJXWSbf0eCxcAqiASm9l0ilg4dUlHxDq7VxCe-PX6mFQHkHbhklGWhXou3jMEl2wxuidJCWCGi48a-MWhENxDnlKz9xX-yu24BqRxFVcsX6wXXKb9R3-v0JccBQGJbwZWALqnhbt6V8109mSLF3cc2U25GjoehLav-743k-zVbrSwu3jrx5fkAFFDgnltZQQDq29eP4adoCaGcfW6yLQ37fi-NJKWoh7PjqMDLdWBGK5cqnTFYqPNQlPtJzG2dHwJnZhb5_3KBoBV4GT_7cQ.jpg",
+        "https://cdn4.telesco.pe/file/Is6kUj_pRL_CXc3I47uHzGsn_lPAbcs0kUik5zMdqYKc2ZPw2Q64wPcMtgob1weK3370nPKrQ_3_KZTFAAxbBsTHTRkcZQk9DRooGOiqkeEM3cOwyBUcYXfP2XI5vdVNFJEdymVsLA4wIgmUqUZnSwd8u5cYQXKCoLT7x8eoJNF-NdNRfpGd48OkXi_t0mh4plWp6OckbQk3xYIe1kymOLWwelvghCpxgzW_CoyuvPTKqR2bOuEbMNVXciUZwjreqW68VyVonwsjs7AJKPpz8tJdtLele4DrsyhV0fjLwhwyRkKv8Hyfj03MmoBNus_u6gUYqdz0VJGb_qUQiE0_ZQ.jpg"
+      ],
+      "hasVideo": false,
+      "tags": []
+    },
+    {
+      "postId": 2455,
+      "postUrl": "https://t.me/LevaToysKrd/2455",
+      "date": "2026-11-17T19:35:59+00:00",
+      "views": "815",
+      "text": "Готовые наборы брелков в прикассовую зону ❤️",
+      "photos": [
+        "https://cdn4.telesco.pe/file/lv5WrK35xztOhRMi6914k5ado5wEOYMJKxajfrf9WrwMhaCrhYUz2wRVGqxUTTqv66Mv0iPRoKgr2fErzUjBs4Usye6fIhkvqz_Pc7dbRqivUldOheHAkyOAzpJlzCWhyoQM0ad3zb6B0aDyITp1y68g7TqpTe6ZwlnwlI1lFHrKMfJORvlHf9JXEvhB-pWIDssWsQkWH5Osbwt55DX2p6kmyN7lx1QPF7IyfdXqiCxx-x5tC0_V8Tro_XSVsqA_1sGDNDr4dqqKVbuXtrMMN-rzgT4hGZDf-0747kwx5Cjau5gpRh4ZPkTEXmHHuTL1l_trwxMdVC463jN1275VUA.jpg"
+      ],
+      "hasVideo": false,
+      "tags": []
+    },
+    {
+      "postId": 2454,
+      "postUrl": "https://t.me/LevaToysKrd/2454",
+      "date": "2026-11-15T13:29:39+00:00",
+      "views": "912",
+      "text": "Ваши стойки ❤️\n#отзывы@LevaToysKrd",
+      "photos": [
+        "https://cdn4.telesco.pe/file/NPRBanbwe6Pd1n1HQFGzp4sUiyjZQ4b1L4d6BwQa6uJS8vopKb2jdttAXJn3T4vK9_cjiJ7a_HQ_N37W2ensuQ3J9sOQ3rUgMVDQN2Dk71xdNu2yeTExEAf6UEC1h-drJKueXQUmZSM1Eg3KHp_APVAvmBr2ZPLrzU9TtY_e_3sudvcTByHULS2sDhVaxwlaB3zElBYwCG6OXX9njL_QRhHliH1vj2HlpxbZx7vzLYgwQ07ol_2t6XHMcyrPDzoMBQ-mR7Dj58eyl4E7qSAptWIlERybsQSNL5a5AzIfi6GexliXpUhMjh4nN0FFgN9qnNOsZSDOhP7T0_1zKXFaVw.jpg"
+      ],
+      "hasVideo": false,
+      "tags": [
+        "#отзывы@LevaToysKrd"
+      ]
+    },
+    {
+      "postId": 2429,
+      "postUrl": "https://t.me/LevaToysKrd/2429",
+      "date": "2026-11-03T19:06:00+00:00",
+      "views": "1.32K",
+      "text": "НОВИНКИ ❤️",
+      "photos": [
+        "https://cdn4.telesco.pe/file/cDU2I-Avfn4QtjOy0dKk3ON1vFIwy5VzY6EPhA00dgyTD-2POnJO_k4QSj6Nf8QmvMm7jKjkxsIjcdqOlSVqk8beUepqEP1JnAL9y8TXKrCxM8sB8Ff8ORKjP-FHK5grPdPKnUYZ1zQ48wC6P1RIhU3buCB39i5ek1TY90wM1GtvPR2Vcqbxys24qBd-7baNAQF9TJ8MvHRZOw-4slcSraLwt_hn4X6aee4-QFX9ZP5ibA9QzBH_iie2rKqq7TJWegS5Q-9b_1x7b0TKB_oyhC2pZbs34SXqtpN5r0_Pg4xrSxIWXPgWo1ITee3Gvxz6fBrP_M3l6ZyRh4F7UUDwHQ.jpg",
+        "https://cdn4.telesco.pe/file/mkJ27ECcPJhchxGDuwu95v-YRQli1eS_MkSfb7Oh7OFq_kC8xNU1U2B7ihQCd1_HQvkwjbPvivqF_WWo3-8TOe3F4ZcS-05dyEVi6mJRdnYzElELbo0qDrxGosNrzTVRYRVem9iWj2O8wggTuL8_YTenJ0l8iQfoLUiDxAYe4U63XaE8lUbU8mfa8DrD3I2pHNzGXdfYdlamIAUI-bavBwZmxkvYiQaLBjgwqGuC0TEIeXsPD8EtLaTcXTX0X55kf2iPluGsE1wnBUlh2Cj-nm8N2Nk-lkf3mwN2rSMYmRHH_L2XB1BsqiDwXTnRL5otT4RHK7L_Q8X2w3Hpnp1ByA.jpg",
+        "https://cdn4.telesco.pe/file/Yw9L2HXO7xylEwuVWsdtljXSH2g2ZaOCrxYMqszFane1ArUFfTTCT2RaOPOtulzUvFEmRu2lTD8OiCybqaufmm9deGOjmGJaXPy9FQRkuk_9iXmepA0necMawgxXMN6lHDGWw5R2hM0jnoUnUu1FM1WWVT2bKGwOnbC6CPkoZzQiM1UnSRdcr1E63DRs3BVDDtzRxbjsOb6RZD0tVAVsCFGjzL_Mw1BePiYDh7hEiUPXxnAZg9kJLsqxImhgSZwgjZHsYUXywqesjzh9EA2YnAYMJT8801ub_iFW1dabaER2E0avD4E9DmTqDuz0FZELBDoKmTswMaas17TbBuCAHg.jpg",
+        "https://cdn4.telesco.pe/file/JJSBs2bUwy5-6s12H-QEh6-nLeT66sIaR9Q_N18Ar1IrctKkFPQfAmG0AOsBIFz_4cendWbh_0ULczGPTs4BvRDphXgL6zIp_yvw5MujMWp_uqYgBBXX4sJRO1agkY9zPtUl4kXlfCB4yrKSF22ofkBdUXdlFTCZUorPX8IalFqH01emkp5Rci6-f7XYKXCuJp5MA5VfrLG1TZ66DB6oR-G7h6FkiW5TqRE86knpaySvuEFlmLjmwX2rs3eNAZ9XHGUMWg5lHPLNLsPHrBALRhEjaoJ-JVv3tiojthxRbmwyndzSQgKpQ1uBAGxH1e5tv7WZmmg8y9Huf_4eRXXLRg.jpg",
+        "https://cdn4.telesco.pe/file/Wz8FcONRlK6hhew99Yjw6YgkCLefjPspQJ1XwMOM2CG4Hrw0sE0Z2pmF8MG6l0MI7tHvXmfaXvkLogPDtHdqbOh4CQD1LuFO9eDV0USh2QVBjx7VshnxKNlV--PygjUc_kw5fEkjhlSoKK9_OvuUa0khYWdFTBz88PyQLdUARZ0iH2wSn_r73sIyZQhnll8wyEA2JZ4NDPOkyuDmMwYm5aGRRSR7v9KGe8R2D313sC3t4odak5qb3bRZJCUKx2jV1TUgkIusz_pYyRGM7nKs72tAlYmIN2pqZ6hYvAIyBlHPgv7Da0I-4prNeg87Ff1sKk-vsC_hKlFh-xnW2kx9rQ.jpg",
+        "https://cdn4.telesco.pe/file/M3wjjWXuE_WTWPWihpFn9wdw-J0oTiuULcp2wJpVg5pfefpBYO0h-W-7UZg6Us4_bS5t67kILuVsFVd7zd8TN_aG5vc6YEsrIflwLvzm2gC_I2CqaIgio815FvvONxdbatgguq94HwE-e40PcfjXOMcp-j140aYaSZuL5XhIIvdV6FIfzI9MouxwK-hAbzHBiytU9FRG2RvfFvOK8FvcG38xnay9yCikuxhxRXbp7DWsHvgiTbI0uSipn6HC_0zMdShHJIELWSLCUIYqKYMSwqZh1OEqXvzCBrneecDH2fF91cnNYLyzZoBwt7-QZUmVtqc3D2udhKlSWKD-TXLYPw.jpg",
+        "https://cdn4.telesco.pe/file/Dz9dDG0W6tOVyaT3J9-To7NDclvbMuCDerA8kUtGka7I8qTsa4gQiFqfdKroc99A0iCxYCJStLHOTfP2Pw8zGrVrf0F_EYFrSkRIZXxazEaQWw8aGePkwtZnwDMvuveLgXNQJ8d7xVEDYInX2Dyp85NWAKpMvTOuShvKnCEfWl8nYvu7xpNlqUbP2XqfyOZL895qjmEyOJcdcYS9L_dBDkYciELE7qoJwDy07v_D_c8BUpADGnYQY6-zm_QhEQsGN0hTd_B8oqitzI_M0Z1-ZjLNWTX9kEnd1NHPZa0Nw9V4qMoVlTtKjqhEJw3nAj4kcd1ROnMBt1hkrfSyw_7qmA.jpg",
+        "https://cdn4.telesco.pe/file/QXEFc5gHCaUYapFN6y7lQUxUiydgK0ufr638IJBRhBZLW267IC3tkWN0RM7Zwz3H2ikSrmbVO4FYmTZZP-Fs9m8j9UgVVvCBi_fcL1T1g6EAhim7iwvzzN8WvAa5RYrx0WhSGclce4qhjFkPMsAbrZazV_ct7raxD-j-CS7o6aCVSonP2C9JIHb9qD-IHGRiII56Unfvms1GHBFMYfw0D3nZQMPXpraD5fwYCpy2800lNuzmwHXdGs8zr1oofDQ8DWqjmMFMPxMf9iupa9LykRvsvHfWEogbOYafs7vljAuzRTnzwDuEE1DGbGkPLPlJyCvPiZgZjpOd3NeIVs29Mw.jpg",
+        "https://cdn4.telesco.pe/file/jEau_wqgtwkW9V-j9bfXOOYG6_PdC34VA8dniL-cGoIXYnzqHRYRM5IgBOdrk3uD0j0ibefVYfo6bVGDUhLTPl3I0VO8fPvCaH2NhFcXBrnVoeLlcBzLTzbaJgYy3-dm2f5FgXWEYkgjaNVEG_a3BKDQ0Bc8EHZDr4sNL3U5klTUdc7ukY2UCHUDHpRuD_PkoY9bkDqEQD4ckFnECCwkRJhinxta4esURhpT3508P66HpVT2POg4Km17ANxMF1RNnWpxwRxWwITEdjDXBxe0EZIrQJbw5zh6GrfPR7ZOcSEBADyaI2ZJjrE0KsClDOl8sjQjweO0w5tk5w-fnJjcDg.jpg"
+      ],
+      "hasVideo": false,
+      "tags": []
+    },
+    {
+      "postId": 2428,
+      "postUrl": "https://t.me/LevaToysKrd/2428",
+      "date": "2026-10-30T16:26:25+00:00",
+      "views": "1.48K",
+      "text": "Евгений - @LevaToysOpt193",
+      "photos": [
+        "https://cdn4.telesco.pe/file/bJwk0wqe9woZG27M8uGIcEryirH7U7KrDDFQyP81G6PPcdvdGWiXJ8KN6G48cKp3KR_dfDu97SBsxiRdL7xsj35ZMBxnuDq_S41Q-Y_QSa377e4ss0OWqbcvtevZjZ78Mv15tgbhjQQc2XrKgF0G-TfMmDGzBJf1abOtiMyx16Am6NkYw_iijcfV1X5MGTEjGIKZG5r8fwr-NrSuvz_Il4KfPnM4rHzbXyDpcM3Q5lSM4tExCipBslzRkmhjiMXGeXqrRCHLH86jJ5ZFqkkjKhg024U3vUlI0FIHGHCg9PnrYl6EMl-gqeicgwbYUnxmEtnrNKFx1VX1l1XxcTNKzA.jpg"
+      ],
+      "hasVideo": false,
+      "tags": []
+    },
+    {
+      "postId": 2427,
+      "postUrl": "https://t.me/LevaToysKrd/2427",
+      "date": "2026-10-27T16:59:41+00:00",
+      "views": "1.75K",
+      "text": "Полный ассортимент брелков уже в ГРУППЕ",
+      "photos": [
+        "https://cdn4.telesco.pe/file/C8tDy0LO8c6k0YRdb1-am8dfTr1c9t04gDEwYzLBbgsTyPITFJ7BKxJXZvj6dGSy9EuBFyQL0rrcWucifl5gs43M_FsbNOLACE9ydCkBz1ArQW2yQ0EvzmMPUgYeDEwlQU-ckCTtbeXqulycfdcu-3NS3hcHaflqLxAh6umPFftgwvMGbx3-pCkqsokNuF2qjVU0eHQWCVregQUsd0ox5hkKmVBzcCpCMcqXqWOLzreey6mk3hCXEYThJO_Y68C011WoMUR0vfyUmSYvwHyg-1p9EnuIXplX4X2bfHRFls61ZkAM_gn7ROysPD7PbAgpqC6aPxiWVwG7qWuyhlh81g.jpg"
+      ],
+      "hasVideo": false,
+      "tags": []
+    },
+    {
+      "postId": 2426,
+      "postUrl": "https://t.me/LevaToysKrd/2426",
+      "date": "2026-10-26T13:51:49+00:00",
+      "views": "1.64K",
+      "text": "ТРЕНДОВЫЕ НАБОРЫ БРЕЛКОВ ❤️",
+      "photos": [
+        "https://cdn4.telesco.pe/file/ithxOdk20ywWcKy7oSH9nJob_84ybJbs1xlE6d069tZRQRAa3kc_vTnKHLS1BHPnuhmhO1ZZ2GTDmSYLi6ATQtQbJXwQ1R4rEfk28SxO9eFMDnAuag7Ml8S2GhlgRVn3xjYyaov-FUtebXa0REfakNuISBzutxnALSSpsDfGWkGwYDkNgAS-tWmrG8YbiWNS9ooHCY_EGVDUPot69eiF9cT6lNtkXX_mgOmdJw2qDXVWErPMpa2biJbizhf5io4YL1NfvVCTepHbY9dJxNCguFgrZOgIr0F26WDWTQZfElr5V6lDQYlQcswmWxcwaClSP9KDHEJBjmaMds_9KTkrRg"
+      ],
+      "hasVideo": true,
+      "tags": []
+    },
+    {
+      "postId": 2425,
+      "postUrl": "https://t.me/LevaToysKrd/2425",
+      "date": "2026-10-25T08:07:43+00:00",
+      "views": "1.38K",
+      "text": "#отзывы@LevaToysKrd",
+      "photos": [
+        "https://cdn4.telesco.pe/file/r3bjicxGsLNIKDBXEHNBfIuAcka2CVSftNgYnAdxkSUFa59PMcCp-gQELmYxAIlU6kdCUAMyEbBDHk4QrXqCGiH9isVqJcCuoP4SeSzZL5lOtxjvCEuvlbqTDEHZp_lef7WgGhQTG4yJtM8q7fzWm_YOKxTuGCpeX_YbBInYjgtDxDxOpeJXfiDsS_SXJl6GIULE8WVHEVULU2SO1B50nR9kUTdYo6wQTVrUdwvuojcO8bLmn6ltcp1YYrmYcWy57Is9uFO63AXBSYtdbgvbUDPnx4I2PCfIof9tsmQHXFccqt1UOER3fDsdJldwy9VTP-ptXd5jqjHAZPmEtLfb6w.jpg"
+      ],
+      "hasVideo": false,
+      "tags": [
+        "#отзывы@LevaToysKrd"
+      ]
+    },
+    {
+      "postId": 2418,
+      "postUrl": "https://t.me/LevaToysKrd/2418",
+      "date": "2026-10-23T18:09:41+00:00",
+      "views": "1.36K",
+      "text": "🧸 Готовые наборы брелков\n36 шт — 9 000 ₽\n48 шт — 12 000 ₽\n60 шт — 15 000 ₽\n72 шт — 18 000 ₽ + стойка в подарок 🎁\n\nВ наборе 30 моделей\nПо 2-4 шт каждый\n\nОтдельно стойка 1600₽",
+      "photos": [
+        "https://cdn4.telesco.pe/file/Th26PAPegb0SVc7Normz2CKgtvAObtRq7lWFWnUztqldt2eySU14m7gQCLMbMIwNs5HUwMipAS6p3JKsLtRRP5s_wJidqxc94PlZvo0WuYaIspzUTum4CAqpMSVOQSeBeklhwilj-Y6b4huc2Tw-k1qCQ3FeWGqz6SRlvyuJGVxWrQ9Bs-W2JJlppiA5kgSiMksX7kAElPlcKuw20Vrc2Fc0QJaOIn1VkEfcNNvx8pHCFRvhDbHzri1cQ7AoQ9tWFFDT8ahnncDiHv7ETo_xwVoAQEFZl1Gi9Fyy80cpYmy8pkW3ZdH7RiaaYDNePw-0k5nZj2mgAmlfEYN2rQAGSA.jpg",
+        "https://cdn4.telesco.pe/file/filHYAgaRArxBfkJEvFOQnyz-EkCUI2iVrD3Ue1afDgrwuxcGw42sDkn91fc4UhDar_6IAWzMRXzuNuxOhhQYq82Ck01w_NzkVdEV_zfl9zFyx4ibKzEqA9wBd_pFIJ66pSg6IgZXevb4V-2ytYWltZovNiBiDglnRnoNl_AnRIYTTPVA8OawaeiddCff4w59tGmMD7KD6GUUWKPs3TF7u_Dn7X8QomA-K-dKsoBSXXu8AlUm6HSGQHHXY5k_SI-ptPDnoimcJkQaC9EW-DtSX6bow4j12W0qeksLIrZZFu4PdAndiSpLJ2EesO1qx7KaQ2Li41h6s97dRAnOKQkxw.jpg",
+        "https://cdn4.telesco.pe/file/tKgT_84QiG8Xtk2qDFDpF7O2NDx22ujjnwF7qJjILk4ALcP33c46u6zov83vhaqhTo_PsNPooP1LL9WZa6Ix1KJ8m3SKaSTlbY1gALrUgG1nJ4SIGm52WcvZCwv94Csm_vtR5_-XnV7tjoVaSIDAcSnyQ3-2h7vfHgCpaX5d9QvGwy1Lmu-239Vg8weE7vC_XKAqPc41myuHDtD2JMPNgh7l9ht3iH3DGBxh5WjaMJsRqUbJNoD2zMqvqWDBB_w5f3IUMqT2g3vefMokTOXp-BGOuK0HxJbcdslv4kPNwneaiY8Ub-wBHa-KXlLz3_ZWLvWgLHKwjTv7tAARlWxt4A.jpg",
+        "https://cdn4.telesco.pe/file/Ca0qWWZY2e193eTxluElLp96BI-rD0lyUotDLyP8H-oYmPg7biEsw-R-EZ5MYuM1D5VuS4PgI1KwSKS16S-IlJOuF184wqWpxKKxDZwQZYsSco5bQ_p2OtKCSPamIpnRWU02EyrEqqwt7RfDSblRTtDaG5sJWBifhCVJn0UmlGkY4MY0aKEciIbgs3DFx989_B68_salVfHGaf8CULiOWXWrYetxmfvEkoIVTQODWvtFwM5Jilgzd9LiLCt8ww0azR8qzXrFu-IGHSAW-j8KpVgVGkFXwFxSQ4UCiHGALMDBq3js7ZwsLXxCngADZ6-LJrepuW9jqRaIWo-5jqUM6A.jpg",
+        "https://cdn4.telesco.pe/file/L4Gqu_p8DesWv94MyEP8KKUjeS1PJA9weCcgL_0xfy06dPWIl7CmjmUI-Oe_t2j3RIPHiB60Z5pKWUnIcS1-q3eFe_-t7fCVJXstt-xlcxr37GXAejr0gItxAupHkDvK5k6DPVvJuWFS0AsdMwiAArAAt0466ZSkM6vYfxwCr32Z8QQPOK-hX3Wde64H7J0U9MdSbM_FS2M09OY953sOgC1GPDH3vf0zdzbeB6puea5jdCWMQ7aTCyJuWEZBT_IxtKoYxNT3ZgaOmYyTR-HygRyMoFmTFg-Py9eAtFOebhnKUszJCgTUsNLca11D-O_P4_lTsXS379ooDvZVvatVVA.jpg",
+        "https://cdn4.telesco.pe/file/Zr7HYLmUnTEoVcLzS5KMyY-1BoFk-A_-KVrcKuSlBdHP-49fRc3gxke6nGvHtpl_9bR7Y64y8n7FmEkf1x3tMMJetP__3WnaqBEEGqDjsTuAi4D31Qqx2uEDJYm1AA2G772jdIsGNQm4rCKqpUjOJbQoYm7KtKpOuLYk6xkJIgMkCxeIIpodtppUooL7AXLuTaItph-wDcuj8HFpCRpy_qDxOzCqEegJYIcStCqTThHmdacuP6O4xdbOWjMWpF-GcG1d87hmp3E1aEv7Fd7EMCCZQ3AFdtttwmR4t556po_xWzFWnEXsQ2kgxBRgShegfws1BIzqE84kcBZeCU1H4g.jpg",
+        "https://cdn4.telesco.pe/file/d-rod9T734b5tQTVLPl5Higo7YcURbEWxtDWBuCQu3tuqmjNoWnZZ-NpEgUPvZ13ynf4YvYYPSdzouYEddug4jk4Q0oTxAYwuPDBYQfShNzIfeS6Tf1bAiSpXPlJt3yr2vHw5PDmjx6BrjIieLQn0VatAmbVePmwGM_GN5jyt8mLnbWMDu_Kmv0M6hHa8xmSG11dcE2zxDf3huIUpBxGcD4uOOz_kEFCj-prCCy9BOAFSBYL4mqMrlKpRIoNle5C6Y-e_B5mOcLEEJhUZTdp0OR7nZSyV7d8K6OTpX5nWoU7I3pN5YIbI9ZWv6aq_OXD-uP1NKkJ0-XlSXZe8xLuAA.jpg"
+      ],
+      "hasVideo": false,
+      "tags": []
+    }
+  ],
+  "revision": "24bd5eb95ad4",
+  "syncedAt": "2026-12-09T14:32:46.519Z",
+  "source": "live_telegram"
+}
